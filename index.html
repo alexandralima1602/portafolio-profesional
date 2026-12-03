@@ -1,0 +1,1063 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portafolio profesional de Alexandra Nancy Lima Quispe, estudiante de Ingeniería Informática en la UPCH.">
+<title>Alexandra Lima · Portafolio</title>
+<script>
+  try {
+    const savedTheme = localStorage.getItem('alexandra-theme');
+    if (savedTheme === 'light') document.documentElement.dataset.theme = savedTheme;
+  } catch {}
+</script>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+<script defer src="evidence.js">
+</script>
+<script defer src="scene.js"></script>
+<script defer src="app.js">
+</script>
+<script defer src="galeria-datos.js"></script>
+<script defer src="galeria-publica.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<div id="loader" aria-hidden="true" hidden>
+<strong>Alexandra<em>.</em>
+</strong>
+<span class="loader-label">Cargando portafolio</span>
+<div class="load-track">
+<div id="bar">
+</div>
+</div>
+<span id="pct">0%</span>
+</div>
+<header class="floating-header">
+<a class="monogram" href="#inicio" aria-label="Alexandra Lima, Inicio">AL<span>.</span></a>
+<nav class="mainlinks" id="navigation" aria-label="Navegación principal">
+<a href="#inicio">
+<b aria-hidden="true">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24">
+<path d="M3 11 12 3l9 8v10h-6v-7H9v7H3z">
+</path>
+</svg>
+</b>
+<span>Inicio</span>
+</a>
+<a href="#sobre">
+<b aria-hidden="true">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24">
+<circle cx="12" cy="7" r="4">
+</circle>
+<path d="M4 21v-3a8 8 0 0 1 16 0v3">
+</path>
+</svg>
+</b>
+<span>Acerca de mí</span>
+</a>
+<a href="#cv">
+<b aria-hidden="true">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24">
+<rect height="14" rx="2" width="18" x="3" y="7">
+</rect>
+<path d="M8 7V3h8v4M3 13h18">
+</path>
+</svg>
+</b>
+<span>Desarrollo profesional</span>
+</a>
+<a href="#proyectos">
+<b aria-hidden="true">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24">
+<rect height="7" rx="1" width="7" x="3" y="3">
+</rect>
+<rect height="7" rx="1" width="7" x="14" y="3">
+</rect>
+<rect height="7" rx="1" width="7" x="3" y="14">
+</rect>
+<rect height="7" rx="1" width="7" x="14" y="14">
+</rect>
+</svg>
+</b>
+<span>Proyectos</span>
+</a>
+<a href="#competencias">
+<b aria-hidden="true">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24">
+<path d="m12 21-8-8a5 5 0 0 1 8-6 5 5 0 0 1 8 6z">
+</path>
+</svg>
+</b>
+<span>Competencias blandas</span>
+</a>
+<a href="#anexos">
+<b aria-hidden="true">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24">
+<path d="M7 3h10v7a5 5 0 0 1-10 0zM7 5H3v3a4 4 0 0 0 4 4m10-7h4v3a4 4 0 0 1-4 4M12 15v6m-5 0h10">
+</path>
+</svg>
+</b>
+<span>Anexos</span>
+</a>
+<a href="#contacto"><b aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg></b><span>Contacto</span></a>
+</nav>
+<a class="icon-button github-link" href="https://github.com/alexandralima1602" target="_blank" rel="noopener" aria-label="GitHub de Alexandra Lima" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.8-1.33-3.8-1.33-.5-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1.01 1.71 2.63 1.22 3.27.93.1-.72.4-1.22.72-1.5-2.5-.29-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.15a10.8 10.8 0 0 1 5.64 0c2.15-1.46 3.1-1.15 3.1-1.15.61 1.55.23 2.7.11 2.98.72.79 1.15 1.79 1.15 3.02 0 4.32-2.64 5.27-5.16 5.55.4.35.77 1.03.77 2.08v3.11c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"/></svg></a>
+<button class="icon-button" id="theme" type="button" aria-label="Activar tema claro">☼</button>
+</header>
+<main id="contenido" tabindex="-1">
+<section class="hero" id="inicio" data-view aria-labelledby="hero-title">
+<div class="copy">
+<small>Ingeniería Informática · UPCH</small>
+<h1 id="hero-title">Alexandra <em>Lima<span>.</span></em>
+</h1>
+<p class="role-label">Competencias e intereses profesionales</p>
+<p id="role" aria-hidden="true">Ingeniería Informática</p>
+<details class="specialties">
+<summary>Ver todas las áreas</summary>
+<p>Ingeniería Informática · Data Engineering · Data Science · Artificial Intelligence · Data Analytics &amp; BI · Process Automation · UX/UI Design · Quality Assurance · Software Development</p>
+</details>
+<p>Estudiante de Ingeniería Informática. Me interesa transformar datos en conocimiento, automatizar procesos y diseñar soluciones digitales centradas en las personas.</p>
+<a class="btn primary" href="#proyectos">Explorar proyectos ↗</a> <a class="btn" href="assets/documentos/cv-alexandra-lima.pdf" data-dialog="cvViewer">Visualizar CV ↗</a>
+</div>
+<div class="scene" id="scene"><div class="orbital-field" aria-hidden="true"></div><canvas id="orbitCanvas" aria-hidden="true"></canvas><ul class="orbit-tech"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3H8a3 3 0 0 0-3 3v4h7m0-7h4a3 3 0 0 1 3 3v4a3 3 0 0 1-3 3H8a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-2h-7M9 6h.01m6 12h.01"/></svg><span>Python</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 6c0 2-3 3-7 3S5 8 5 6s3-3 7-3 7 1 7 3ZM5 6v12c0 2 3 3 7 3s7-1 7-3V6M5 12c0 2 3 3 7 3s7-1 7-3"/></svg><span>SQL</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 16v-5m6 5V8m6 8V4"/></svg><span>Power BI</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4L12 3Z"/></svg><span>IA</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4H6v6h6m0-6h6v6h-6m0-6v16H6v-6h6m0-4h6v4h-6"/></svg><span>UX/UI</span></li></ul>
+<div class="drop" id="drop">
+<div class="rig" id="rig">
+<div class="strap">ALEXANDRA • DIGITAL ID</div>
+<div class="clip">
+</div>
+<div class="id"><canvas id="badgeCanvas" aria-hidden="true"></canvas>
+<div class="face">
+<img draggable="false" alt="Fotografía profesional" src="assets/1e07e89a5f4cdd7e.jpg" width="1024" height="1024" fetchpriority="high"/>
+<div class="badge-caption"><strong>ALEXANDRA LIMA</strong><span>INFORMÁTICA / UPCH</span></div>
+<div class="shine">
+</div>
+</div>
+<div class="face back">
+<strong>AL.</strong>
+<small>DATA • TECH • DESIGN</small>
+<div class="shine">
+</div>
+</div>
+</div>
+</div>
+</div>
+<p class="hint">Arrastra el carnet para moverlo</p>
+</div>
+<div class="badge-controls">
+<button id="flip">Girar carnet</button>
+</div>
+</section>
+<section class="view about-view" data-view id="sobre" aria-labelledby="sobre-title">
+  <header class="about-heading">
+    <span class="view-kicker">Perfil</span>
+    <h2 id="sobre-title">Acerca de <em>mí</em></h2>
+  </header>
+
+  <div class="about-columns">
+    <div class="about-editor" aria-label="Editor de perfil">
+      <div class="about-window">
+        <div class="about-window-bar">
+          <span class="about-window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>alexandra / portafolio</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg>
+        </div>
+        <div class="about-comparison">
+          <div class="about-layer about-layer-profile" role="group" aria-label="profile.py">
+            <span class="about-filename" aria-hidden="true">profile.py</span>
+            <ol class="about-code" id="aboutProfileCode"></ol>
+          </div>
+          <div class="about-layer about-layer-compare" role="group" aria-label="projects.py">
+            <span class="about-filename" id="aboutCompareFile" aria-hidden="true">projects.py</span>
+            <ol class="about-code" id="aboutCompareCode"></ol>
+          </div>
+          <div class="about-divider" aria-hidden="true"></div>
+          <span class="about-handle" aria-hidden="true">‹ ›</span>
+          <input id="aboutSplit" class="about-split" type="range" min="0" max="100" value="52" aria-label="Archivo visible en el comparador de código" aria-describedby="aboutEditorHint">
+        </div>
+        <div class="about-file-select" role="group" aria-label="Archivo para comparar">
+          <span>Comparar con</span>
+          <button type="button" data-about-file="projects" aria-pressed="true">projects.py</button>
+          <button type="button" data-about-file="hobbies" aria-pressed="false">hobbies.py</button>
+        </div>
+      </div>
+      <p class="about-editor-hint" id="aboutEditorHint">Arrastra el divisor o usa las flechas del teclado para explorar los archivos.</p>
+    </div>
+
+    <div class="about-bio">
+      <div class="about-identity">
+        <span class="about-person-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2 M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg></span>
+        <div><h3>Alexandra Nancy Lima Quispe</h3><p>Computer Science Student · UPCH</p></div>
+      </div>
+      <h3 class="about-statement">Datos, tecnología y creatividad para transformar ideas.</h3>
+      <p>Estudiante de Ingeniería Informática con experiencia en transformación digital, análisis de datos, automatización y desarrollo de soluciones tecnológicas. Me apasiona aprender, investigar y crear herramientas que generen un impacto positivo, con especial interés en ingeniería de datos, ciencia de datos e inteligencia artificial.</p>
+      <p>Este portafolio reúne mi trayectoria, proyectos, competencias y aprendizajes durante mi formación universitaria. Es un espacio para compartir mi crecimiento, fortalecer mi perfil en ingeniería de datos y explorar el diseño de soluciones centradas en las personas.</p>
+      <div class="about-social" aria-label="Enlaces de contacto">
+        <a href="https://www.linkedin.com/in/alexandra-lima-45574a28b" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v11 M4 4v.1 M9 20V9m0 4a5 5 0 0 1 5-4c3 0 5 2 5 5v6"/></svg> LinkedIn</a>
+        <a href="https://github.com/alexandralima1602" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-3a3 3 0 0 0-.8-2.3c2.7-.3 5.6-1.3 5.6-6a4.7 4.7 0 0 0-1.3-3.3 4.3 4.3 0 0 0-.1-3.3s-1-.3-3.4 1.3a13 13 0 0 0-6 0C6.6 3.8 5.6 4.1 5.6 4.1a4.3 4.3 0 0 0-.1 3.3A4.7 4.7 0 0 0 4.2 10.7c0 4.7 2.9 5.7 5.6 6A3 3 0 0 0 9 19v3"/></svg> GitHub</a>
+        <a href="mailto:limaalexandranancy@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3z m0 2 9 6 9-6"/></svg> Correo</a>
+      </div>
+      <ul class="about-stats" aria-label="Portafolio en cifras">
+        <li><a href="#proyectos"><strong data-about-count="#proyectos .project">6</strong><span>Proyectos</span></a></li>
+        <li><a href="#cv/certificaciones"><strong data-about-count="#panel-certificaciones .realcert">7</strong><span>Certificaciones</span></a></li>
+        <li><a href="#anexos"><strong data-about-count="#anexos .award">2</strong><span>Reconocimientos</span></a></li>
+      </ul>
+      <h3 class="about-subtitle">Intereses profesionales</h3>
+      <ul class="about-interests">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7c0-4 16-4 16 0s-16 4-16 0v10c0 4 16 4 16 0V7 M4 12c0 4 16 4 16 0"/></svg> Data Engineering</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16 M8 15l4-5 4 2 4-6"/></svg> Data Science</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5Z"/></svg> Artificial Intelligence</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 2-9 12h7l-1 8 10-12h-7z"/></svg> Process Automation</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9m5 11V5m6 15v-8m5 8V3"/></svg> Data Analytics &amp; Business Intelligence</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v16H3z m0 5h18m-12 0v11"/></svg> UX/UI Design</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg> Software Development</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 22 7-5c2-2 2-5 2-11l-9-4-9 4c0 6 0 9 2 11z m-4-10 3 3 5-6"/></svg> Quality Assurance</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="about-chapter" aria-labelledby="aboutHobbiesTitle">
+    <h3 id="aboutHobbiesTitle">Más allá del código</h3>
+    <p>Lo que disfruto fuera del mundo de la tecnología.</p>
+    <ul class="about-hobbies">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 0-9 9h1a2 2 0 0 0 1-3.7 1 1 0 0 1 .5-1.8H17a4 4 0 0 0 4-3.5Z M7 12h.1M10 7h.1M15 7h.1M17 11h.1"/></svg><h4>Pintar</h4><p>Creatividad y expresión artística.</p></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18v10H3zM3 10 2 6l17-4 1 4-17 4m4-5 3 3m3-4 3 3m-6 6 4 2-4 2z"/></svg><h4>Ver series</h4><p>Disfrutar historias y descubrir nuevas perspectivas.</p></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.3 6.7L21 12l-6.7 2.3L12 21l-2.3-6.7L3 12l6.7-2.3z M20 2v4m-2-2h4"/></svg><h4>Ver anime</h4><p>Disfrutar la animación y sus historias.</p></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10c2 0 3 1 4 4l1 5c.5 3-2 4-4 2l-2-2H8l-2 2c-2 2-4.5 1-4-2l1-5c1-3 2-4 4-4Zm0 3v4m-2-2h4m7-1h.1m3 2h.1"/></svg><h4>Jugar videojuegos</h4><p>Entretenimiento, estrategia y exploración.</p></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16v8a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z M2 9h20 M7 6l10-2m-6 1-.5-2m-3 6V7"/></svg><h4>Cocinar</h4><p>Experimentar con recetas y nuevos sabores.</p></li>
+    </ul>
+  </section>
+
+  <section class="about-chapter" aria-labelledby="aboutJourneyTitle">
+    <h3 id="aboutJourneyTitle">Mi trayectoria</h3>
+    <ol class="about-timeline">
+      <li><button type="button" aria-expanded="true" aria-controls="aboutMilestone1"><span>2021</span><strong>ISEF y UPCH</strong></button></li>
+      <li><button type="button" aria-expanded="false" aria-controls="aboutMilestone2"><span>2023–2024</span><strong>Investigación</strong></button></li>
+      <li><button type="button" aria-expanded="false" aria-controls="aboutMilestone3"><span>2025</span><strong>Proyectos web</strong></button></li>
+      <li><button type="button" aria-expanded="false" aria-controls="aboutMilestone4"><span>2026</span><strong>Prácticas UPCH</strong></button></li>
+    </ol>
+    <div class="about-milestone" id="aboutMilestone1"><p>Inicié Ingeniería Informática en la UPCH y obtuve el segundo premio especial de USAID en Regeneron ISEF por una investigación sobre ecotableros de pulpa de café.</p><a href="#anexos">Ver reconocimiento ↗</a></div>
+    <div class="about-milestone" id="aboutMilestone2" hidden><p>Colaboré en el desarrollo y la documentación de una plataforma para clasificar comentarios sobre la vacuna contra el VPH.</p><a href="#cv/experiencia">Ver experiencia ↗</a></div>
+    <div class="about-milestone" id="aboutMilestone3" hidden><p>Participé en una aplicación demostrativa para trámites de FACI y FAVEZ y en el diseño de un tablero web Kanban.</p><a href="#proyectos">Ver proyectos ↗</a></div>
+    <div class="about-milestone" id="aboutMilestone4" hidden><p>En la Unidad de Simulación de la UPCH apoyo el ajuste de sistemas institucionales, la automatización y la gestión de simulaciones.</p><a href="#cv/experiencia">Ver experiencia ↗</a></div>
+  </section>
+
+  <div class="plan-link about-plan">
+    <div><small>Desarrollo Profesional II · UPCH</small><h3>Mi ruta profesional</h3><p>Formación, consolidación, ingeniería de datos y proyección internacional.</p></div>
+    <a class="btn" href="#plan">Explorar mi plan ↗</a>
+  </div>
+</section>
+
+<section class="view roadmap-view" id="plan" data-view aria-labelledby="plan-title">
+  <header class="career-header">
+    <div class="career-meta"><a class="text-link" href="#sobre">← Acerca de mí</a><span>Desarrollo Profesional II · UPCH</span></div>
+    <span class="view-kicker">Plan de carrera</span>
+    <h2 id="plan-title">Mi ruta <em>profesional</em></h2>
+    <p>De la formación universitaria a la ingeniería de datos y la investigación internacional.</p>
+  </header>
+
+  <section class="career-roadmap" id="ruta" aria-label="Ruta profesional interactiva">
+    <div class="career-map">
+        <svg class="career-route career-route-horizontal" viewBox="0 0 1000 280" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="career-gradient-horizontal" x2="1" y2="0">
+              <stop offset="0" stop-color="var(--cyan)"/><stop offset=".44" stop-color="var(--violet)"/><stop offset="1" stop-color="var(--lime)"/>
+            </linearGradient>
+            <path id="career-line-horizontal" d="M26 190 H55 Q85 190 85 160 V112 Q85 85 115 85 H200 Q230 85 230 115 V164 Q230 195 264 195 H427 Q459 195 459 163 V116 Q459 85 492 85 H654 Q686 85 686 116 V164 Q686 195 718 195 H965" pathLength="100"/>
+          </defs>
+          <use class="career-route-base" href="#career-line-horizontal"/>
+          <use class="career-route-draw" href="#career-line-horizontal" stroke="url(#career-gradient-horizontal)"/>
+          <use class="career-route-marks" href="#career-line-horizontal" stroke="url(#career-gradient-horizontal)"/>
+          <path class="career-route-arrow" d="m955 186 11 9-11 9"/>
+          <g class="career-particles"><circle cx="57" cy="130" r="2"/><circle cx="208" cy="52" r="2"/><circle cx="290" cy="157" r="2.5"/><circle cx="355" cy="102" r="2"/><circle cx="475" cy="66" r="2"/><circle cx="536" cy="144" r="2.5"/><circle cx="659" cy="48" r="2"/><circle cx="739" cy="137" r="2"/><circle cx="913" cy="154" r="2.5"/></g>
+        </svg>
+        <svg class="career-route career-route-vertical" viewBox="0 0 86 400" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="career-gradient-vertical" x2="0" y2="1">
+              <stop offset="0" stop-color="var(--cyan)"/><stop offset=".44" stop-color="var(--violet)"/><stop offset="1" stop-color="var(--lime)"/>
+            </linearGradient>
+            <path id="career-line-vertical" d="M26 13 V50 V80 Q26 100 42 100 Q58 100 58 120 V150 V180 Q58 200 42 200 Q26 200 26 220 V250 V280 Q26 300 42 300 Q58 300 58 320 V350 V386" pathLength="100"/>
+          </defs>
+          <use class="career-route-base" href="#career-line-vertical"/>
+          <use class="career-route-draw" href="#career-line-vertical" stroke="url(#career-gradient-vertical)"/>
+          <use class="career-route-marks" href="#career-line-vertical" stroke="url(#career-gradient-vertical)"/>
+          <path class="career-route-arrow" d="m52 380 6 7 6-7"/>
+          <g class="career-particles"><circle cx="41" cy="20" r="2"/><circle cx="13" cy="88" r="1.5"/><circle cx="71" cy="193" r="2"/><circle cx="39" cy="277" r="2"/><circle cx="76" cy="368" r="2"/></g>
+        </svg>
+        <ol class="career-stops" aria-label="Estaciones del plan de carrera">
+          <li class="career-stop career-stage-1">
+            <button type="button" aria-pressed="true" aria-controls="career-stage-1">
+              <span class="career-stop-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5c4 3 8 3 12 0v-5m4-2v6"/></svg><span aria-hidden="true">01</span></span>
+              <span class="career-stop-label"><strong>Formación y prácticas</strong><small>Etapa actual</small></span>
+            </button>
+          </li>
+          <li class="career-stop career-stage-2">
+            <button type="button" aria-pressed="false" aria-controls="career-stage-2">
+              <span class="career-stop-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Zm5 0V4h8v3M2 12l10 2 10-2m-10 0v4"/></svg><span aria-hidden="true">02</span></span>
+              <span class="career-stop-label"><strong>Consolidación profesional</strong><small>Corto plazo</small></span>
+            </button>
+          </li>
+          <li class="career-stop career-stage-3">
+            <button type="button" aria-pressed="false" aria-controls="career-stage-3">
+              <span class="career-stop-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6c0-4 16-4 16 0s-16 4-16 0Zm0 0v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg><span aria-hidden="true">03</span></span>
+              <span class="career-stop-label"><strong>Ingeniería de datos</strong><small>Especialización</small></span>
+            </button>
+          </li>
+          <li class="career-stop career-stage-4">
+            <button type="button" aria-pressed="false" aria-controls="career-stage-4">
+              <span class="career-stop-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6m-5 0v6L5 18a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3m-6 12h8m-6 3h.1m3-1h.1"/></svg><span aria-hidden="true">04</span></span>
+              <span class="career-stop-label"><strong>Maestría e investigación</strong><small>Posgrado</small></span>
+            </button>
+          </li>
+        </ol>
+    </div>
+
+    <div class="career-stage-details">
+      <article class="career-detail career-stage-1" id="career-stage-1" aria-labelledby="career-stage-title-1">
+        <header><span class="career-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5c4 3 8 3 12 0v-5m4-2v6"/></svg></span><div><small>Etapa actual</small><h3 id="career-stage-title-1">Formación y prácticas</h3></div></header>
+        <ul class="career-goals"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Ingeniería Informática en la UPCH.</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Prácticas preprofesionales en la Unidad de Simulación FAMEE.</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Desarrollo y automatización de sistemas para apoyar la gestión de información y la mejora de procesos.</li></ul>
+        <ul class="career-tags" aria-label="Temas de la estación"><li>UPCH</li><li>FAMEE</li><li>Automatización</li></ul>
+      </article>
+      <article class="career-detail career-stage-2" id="career-stage-2" aria-labelledby="career-stage-title-2" hidden>
+        <header><span class="career-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Zm5 0V4h8v3M2 12l10 2 10-2m-10 0v4"/></svg></span><div><small>Corto plazo</small><h3 id="career-stage-title-2">Consolidación profesional</h3></div></header>
+        <ul class="career-goals"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Culminar la carrera de Ingeniería Informática.</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Obtener el título profesional.</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Consolidar mi experiencia y asumir un rol profesional junior.</li></ul>
+        <ul class="career-tags" aria-label="Temas de la estación"><li>Titulación</li><li>Rol junior</li></ul>
+      </article>
+      <article class="career-detail career-stage-3" id="career-stage-3" aria-labelledby="career-stage-title-3" hidden>
+        <header><span class="career-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6c0-4 16-4 16 0s-16 4-16 0Zm0 0v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg></span><div><small>Especialización</small><h3 id="career-stage-title-3">Ingeniería de datos</h3></div></header>
+        <ul class="career-goals"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Especializarme en arquitectura y gestión de datos.</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Aplicar lo aprendido en cursos y certificaciones a proyectos de datos.</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Fortalecer mis conocimientos en SQL, análisis de datos, Power BI, automatización e inteligencia artificial.</li></ul>
+        <ul class="career-tags" aria-label="Temas de la estación"><li>SQL</li><li>Power BI</li><li>Arquitectura de datos</li><li>IA</li></ul>
+      </article>
+      <article class="career-detail career-stage-4" id="career-stage-4" aria-labelledby="career-stage-title-4" hidden>
+        <header><span class="career-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6m-5 0v6L5 18a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3m-6 12h8m-6 3h.1m3-1h.1"/></svg></span><div><small>Posgrado</small><h3 id="career-stage-title-4">Maestría e investigación</h3></div></header>
+        <ul class="career-goals"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Realizar una maestría en el extranjero.</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Orientar el posgrado a Ciencias de la Computación o Inteligencia Artificial.</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Participar en investigación tecnológica y desarrollar soluciones innovadoras.</li></ul>
+        <ul class="career-tags" aria-label="Temas de la estación"><li>Ciencias de la Computación</li><li>IA</li><li>I+D</li></ul>
+      </article>
+      <div class="career-controls">
+        <button type="button" id="careerPrevious" aria-disabled="true">← Anterior</button>
+        <span id="careerStationStatus" role="status" aria-live="polite" aria-atomic="true">Estación 1 de 4</span>
+        <button type="button" id="careerNext" aria-disabled="false">Siguiente →</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="career-content">
+    <section class="career-chapter" aria-labelledby="actions-title">
+      <h3 id="actions-title">¿Cómo voy a lograrlo?</h3>
+      <div class="career-actions">
+        <article><span class="career-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6c0-4 16-4 16 0s-16 4-16 0Zm0 0v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg></span><h4>Especialización</h4><p>Cursos, certificaciones y proyectos de datos para aplicar lo aprendido.</p></article>
+        <article><span class="career-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Zm5 0V4h8v3M2 12l10 2 10-2m-10 0v4"/></svg></span><h4>Experiencia</h4><p>Prácticas y proyectos reales, con evidencias de mi contribución en el portafolio.</p></article>
+        <article><span class="career-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6m-5 0v6L5 18a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3m-6 12h8m-6 3h.1m3-1h.1"/></svg></span><h4>Posgrado e investigación</h4><p>Investigar becas, universidades y requisitos, y participar en proyectos tecnológicos.</p></article>
+      </div>
+      <div class="career-profile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5z m9 0v6h5m-10 5h6m-6 4h6"/></svg><div><h4>Fortalecer mi perfil profesional</h4><p>Actualizar mi CV, documentar mis contribuciones en el portafolio y cultivar mi red profesional en LinkedIn.</p></div>
+      </div>
+    </section>
+
+    <section class="career-chapter" aria-labelledby="career-strategy-title">
+      <h3 id="career-strategy-title">Mi estrategia de crecimiento</h3>
+      <div class="career-accordions">
+        <details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5c-3-2-6-2-10-1v15c4-1 7-1 10 1 3-2 6-2 10-1V4c-4-1-7-1-10 1Zm0 0v15"/></svg><span>Recursos</span></summary><ul><li>Formación universitaria</li><li>Experiencia práctica</li><li>Cursos y certificaciones</li><li>Herramientas tecnológicas</li><li>Redes profesionales</li></ul></details>
+        <details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4L12 2Z"/></svg><span>Oportunidades</span></summary><ul><li>Proyectos tecnológicos</li><li>Prácticas profesionales</li><li>Investigación</li><li>Comunidades tecnológicas</li><li>Becas de posgrado</li></ul></details>
+        <details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 20 8-13 4 6 2-3 6 10H2Zm5-8 3 2 2-2"/></svg><span>Desafíos</span></summary><ul><li>Competencia profesional</li><li>Necesidad de especialización</li><li>Requisitos para estudiar en el extranjero</li><li>Equilibrio entre trabajo, estudio y formación</li></ul></details>
+      </div>
+      <h4 class="career-response-title">Respuesta estratégica</h4>
+      <ul class="career-response">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v16H3zM7 2v6m10-6v6M3 10h18m-13 5 2 2 5-4"/></svg><span>Planificación</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zm9 0h7v7h-7zm-9 9h7v7H4zm9 0h7v7h-7z"/></svg><span>Organización</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h15m-4-4 4 4-4 4m5 4H5m4-4-4 4 4 4"/></svg><span>Adaptabilidad</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5c-3-2-6-2-10-1v15c4-1 7-1 10 1 3-2 6-2 10-1V4c-4-1-7-1-10 1Zm0 0v15"/></svg><span>Aprendizaje continuo</span></li>
+      </ul>
+    </section>
+  </div>
+
+  <article class="career-document">
+    <span class="career-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5z m9 0v6h5m-10 5h6m-6 4h6"/></svg></span>
+    <div><h3>Mi plan de carrera original</h3><p>Desarrollo Profesional II · UPCH · PDF de 9 páginas</p></div>
+    <div class="career-document-actions">
+      <a class="btn" href="assets/documentos/plan-de-carrera.pdf" data-dialog="careerDocument">Visualizar PDF</a>
+      <a class="btn" href="assets/documentos/plan-de-carrera.pdf" download="Plan-de-carrera.pdf">Descargar PDF ↓</a>
+    </div>
+  </article>
+</section>
+
+<section class="view professional-view" data-view id="cv" aria-labelledby="cv-title">
+<div class="view-intro"><span class="view-kicker">Experiencia y formación</span><h2 id="cv-title">Desarrollo <em>profesional</em>
+</h2></div>
+<div class="tabs" role="tablist" aria-label="Desarrollo profesional">
+<button role="tab" type="button" id="tab-curriculum" aria-controls="panel-curriculum" aria-selected="true" tabindex="0">Currículum Vitae</button>
+<button role="tab" type="button" id="tab-experiencia" aria-controls="panel-experiencia" aria-selected="false" tabindex="-1">Experiencia profesional</button>
+<button role="tab" type="button" id="tab-formacion" aria-controls="panel-formacion" aria-selected="false" tabindex="-1">Formación académica</button>
+<button role="tab" type="button" id="tab-certificaciones" aria-controls="panel-certificaciones" aria-selected="false" tabindex="-1">Certificaciones</button>
+<button role="tab" type="button" id="tab-herramientas" aria-controls="panel-herramientas" aria-selected="false" tabindex="-1">Tecnologías y herramientas</button>
+</div>
+<div class="tab-panel" role="tabpanel" id="panel-curriculum" aria-labelledby="tab-curriculum" tabindex="0">
+  <div class="professional-bento">
+    <article class="professional-card professional-resume">
+      <div class="professional-preview">
+        <a class="professional-paper" href="assets/documentos/cv-alexandra-lima.pdf" data-dialog="cvViewer" aria-label="Visualizar la primera página y abrir el CV completo">
+          <img src="assets/documentos/cv-alexandra-miniatura.jpg" width="480" height="621" alt="Miniatura de la primera página de mi currículum original">
+        </a>
+      </div>
+      <h3>Mi currículum</h3>
+      <p>Experiencia, formación y competencias en el documento original de tres páginas.</p>
+      <div class="professional-actions">
+        <a class="btn primary" href="assets/documentos/cv-alexandra-lima.pdf" data-dialog="cvViewer">Visualizar CV</a>
+        <a class="btn" href="assets/documentos/cv-alexandra-lima.pdf" target="_blank" rel="noopener">Abrir PDF ↗</a>
+        <a class="btn" href="assets/documentos/cv-alexandra-lima.pdf" download="CV_Alexandra_Lima.pdf">Descargar CV ↓</a>
+      </div>
+    </article>
+    <article class="professional-card professional-stack">
+      <div class="professional-orbit">
+        <span class="professional-orbit-core"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v2m0 16v2M2 12h2m16 0h2M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Z"/></svg><strong>Tech Stack</strong></span>
+        <ul class="professional-orbit-ring">
+            <li style="--angle:-75deg"><span class="professional-planet" tabindex="0" role="img" aria-label="Python" data-tech-name="Python"><img src="assets/images/tecnologias/python.svg" width="28" height="28" alt="" decoding="async"></span></li>
+            <li style="--angle:-24deg"><span class="professional-planet" tabindex="0" role="img" aria-label="SQL" data-tech-name="SQL"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6c0-4 16-4 16 0s-16 4-16 0Zm0 0v12c0 4 16 4 16 0V6m-16 6c0 4 16 4 16 0"/></svg></span></li>
+            <li style="--angle:28deg"><span class="professional-planet" tabindex="0" role="img" aria-label="Power BI" data-tech-name="Power BI"><img src="assets/images/tecnologias/powerbi.svg" width="28" height="28" alt="" decoding="async"></span></li>
+            <li style="--angle:79deg"><span class="professional-planet" tabindex="0" role="img" aria-label="Figma" data-tech-name="Figma"><img src="assets/images/tecnologias/figma.svg" width="28" height="28" alt="" decoding="async"></span></li>
+            <li style="--angle:131deg"><span class="professional-planet" tabindex="0" role="img" aria-label="Git" data-tech-name="Git"><img src="assets/images/tecnologias/git.svg" width="28" height="28" alt="" decoding="async"></span></li>
+            <li style="--angle:182deg"><span class="professional-planet" tabindex="0" role="img" aria-label="JavaScript" data-tech-name="JavaScript"><img src="assets/images/tecnologias/javascript.svg" width="28" height="28" alt="" decoding="async"></span></li>
+            <li style="--angle:234deg"><span class="professional-planet" tabindex="0" role="img" aria-label="SharePoint" data-tech-name="SharePoint"><img src="assets/images/tecnologias/sharepoint.svg" width="28" height="28" alt="" decoding="async"></span></li>
+          </ul>
+        <ul class="professional-orbit-ring professional-orbit-inner">
+            <li style="--angle:-75deg"><span class="professional-planet" tabindex="0" role="img" aria-label="Power Apps" data-tech-name="Power Apps"><img src="assets/images/tecnologias/powerapps.svg" width="28" height="28" alt="" decoding="async"></span></li>
+            <li style="--angle:15deg"><span class="professional-planet" tabindex="0" role="img" aria-label="Power Automate" data-tech-name="Power Automate"><img src="assets/images/tecnologias/powerautomate.svg" width="28" height="28" alt="" decoding="async"></span></li>
+            <li style="--angle:105deg"><span class="professional-planet" tabindex="0" role="img" aria-label="Excel" data-tech-name="Excel"><img src="assets/images/tecnologias/excel.svg" width="28" height="28" alt="" decoding="async"></span></li>
+            <li style="--angle:195deg"><span class="professional-planet" tabindex="0" role="img" aria-label="API de OpenAI · GPT-4" data-tech-name="API de OpenAI · GPT-4"><img src="assets/images/tecnologias/openai.svg" width="28" height="28" alt="" decoding="async"></span></li>
+          </ul>
+      </div>
+      <h3>Tech Stack</h3>
+      <p>Herramientas para analizar datos, automatizar procesos y desarrollar soluciones.</p>
+      <div class="professional-actions">
+        <a class="btn" href="#cv/herramientas">Explorar tecnologías ↗</a>
+        <button type="button" id="professionalPause" class="professional-orbit-toggle" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14m8-14v14"/></svg> Pausar órbita</button>
+      </div>
+    </article>
+    <article class="professional-card professional-online">
+      <div><h3>Encuéntrame en línea</h3><p>Conecta conmigo o explora mi trabajo.</p></div>
+      <div class="professional-actions">
+        <a class="btn" href="https://www.linkedin.com/in/alexandra-lima-45574a28b" target="_blank" rel="noopener"><img src="assets/images/tecnologias/linkedin.svg" width="28" height="28" alt="" decoding="async"> LinkedIn ↗</a>
+        <a class="btn" href="https://github.com/alexandralima1602" target="_blank" rel="noopener"><img src="assets/images/tecnologias/github.svg" width="28" height="28" alt="" decoding="async"> GitHub ↗</a>
+        <a class="btn" href="mailto:limaalexandranancy@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3zm0 2 9 6 9-6"/></svg> Correo</a>
+      </div>
+    </article>
+  </div>
+</div>
+<div class="tab-panel" role="tabpanel" id="panel-experiencia" aria-labelledby="tab-experiencia" tabindex="0" hidden>
+  <div class="professional-panel-heading"><h3>Experiencia profesional</h3><p>Prácticas, desarrollo de aplicaciones e investigación aplicada en la UPCH.</p></div>
+  <div class="professional-timeline">
+    <ol class="professional-milestones" aria-label="Experiencias y proyectos aplicados">
+      <li><button type="button" aria-expanded="true" aria-controls="professional-job-0"><small>Abril 2026 · Actualidad</small><strong>Prácticas preprofesionales</strong><span>Trabajo en curso</span></button></li>
+      <li><button type="button" aria-expanded="false" aria-controls="professional-job-1"><small>2025</small><strong>Demo FACI y FAVEZ</strong><span>Prototipo funcional entregado</span></button></li>
+      <li><button type="button" aria-expanded="false" aria-controls="professional-job-2"><small>2025</small><strong>Tablero web Kanban</strong><span>Aplicación funcional desplegada</span></button></li>
+      <li><button type="button" aria-expanded="false" aria-controls="professional-job-3"><small>2023–2024</small><strong>Asistente de investigación</strong><span>Herramienta funcional de investigación</span></button></li>
+    </ol>
+    <div class="professional-job-panels">
+      <article class="professional-card professional-job" id="professional-job-0" aria-labelledby="professional-job-title-0">
+        <div class="professional-job-content">
+          <header class="professional-institution">
+            <img class="professional-upch" src="assets/images/formacion/upch.svg" alt="UPCH" width="100" height="44">
+            <div><small>Unidad de Simulación FAMEE · UPCH</small><h4 id="professional-job-title-0">Prácticas preprofesionales</h4></div>
+          </header>
+          <p>Apoyo a la transformación digital y la gestión de simulaciones mediante ajustes, automatización y mantenimiento de sistemas institucionales.</p>
+          <ul class="professional-job-list"><li><strong>Evaluación ECOE</strong><span>Ajustes de formularios y flujos de evaluación.</span></li><li><strong>Cronogramas FAMED y FAENF</strong><span>Programación de simulaciones y análisis de ocupabilidad.</span></li><li><strong>Sistema de mantenimiento</strong><span>Ajustes al registro y seguimiento de equipos.</span></li></ul>
+          <ul class="professional-tags"><li>Transformación digital</li><li>Datos</li><li>Automatización</li><li>Sistemas institucionales</li></ul>
+        </div>
+        <figure class="professional-evidence professional-evidence-photo"><img src="assets/images/formacion/centro-simulacion-upch.jpg" alt="Entrada al Centro de Simulación de la UPCH" loading="lazy"><figcaption>Centro de Simulación · Fotografía del plan de carrera</figcaption></figure>
+      </article>
+      <article class="professional-card professional-job" id="professional-job-1" aria-labelledby="professional-job-title-1" hidden>
+        <div class="professional-job-content">
+          <header class="professional-institution">
+            <img class="professional-upch" src="assets/images/formacion/upch.svg" alt="UPCH" width="100" height="44">
+            <div><small>Pasantía en desarrollo de aplicaciones web · UPCH</small><h4 id="professional-job-title-1">Demo FACI y FAVEZ</h4></div>
+          </header>
+          <p>Participé en el diseño, prototipado y desarrollo de una aplicación demostrativa para trámites académicos y administrativos.</p>
+          <ul class="professional-job-list"><li><strong>Contribución</strong><span>Interfaz, funcionalidad y experiencia de usuario.</span></li><li><strong>Resultado</strong><span>Demostración del flujo de gestión documental.</span></li></ul>
+          <ul class="professional-tags"><li>Desarrollo web</li><li>UX/UI</li><li>Figma</li><li>JavaScript</li></ul>
+        </div>
+        <figure class="professional-evidence"><img src="assets/images/proyectos/document-tracker/document-tracker-inicio.png" alt="Pantalla principal de Document Tracker, demostración FACI y FAVEZ" loading="lazy"><figcaption>Document Tracker · Captura del prototipo</figcaption></figure>
+      </article>
+      <article class="professional-card professional-job" id="professional-job-2" aria-labelledby="professional-job-title-2" hidden>
+        <div class="professional-job-content">
+          <header class="professional-institution">
+            <img class="professional-upch" src="assets/images/formacion/upch.svg" alt="UPCH" width="100" height="44">
+            <div><small>Proyecto académico grupal · UPCH</small><h4 id="professional-job-title-2">Tablero web Kanban</h4></div>
+          </header>
+          <p>Participé como analista funcional y diseñadora UX/UI en un tablero web para organizar tareas y dar seguimiento al trabajo en equipo.</p>
+          <ul class="professional-job-list"><li><strong>Diseño</strong><span>Requerimientos, flujos de usuario y prototipos en Figma.</span></li><li><strong>Validación</strong><span>Apoyo en pruebas de calidad y documentación.</span></li></ul>
+          <ul class="professional-tags"><li>UX/UI</li><li>QA</li><li>Scrum</li><li>Kanban</li></ul>
+        </div>
+        <figure class="professional-evidence"><img src="assets/images/proyectos/kanban/kanban-tablero.jpeg" alt="Captura del tablero web Kanban con columnas y tareas" loading="lazy"><figcaption>Tablero Kanban · Captura del proyecto</figcaption></figure>
+      </article>
+      <article class="professional-card professional-job" id="professional-job-3" aria-labelledby="professional-job-title-3" hidden>
+        <div class="professional-job-content">
+          <header class="professional-institution">
+            <img class="professional-upch" src="assets/images/formacion/upch.svg" alt="UPCH" width="100" height="44">
+            <div><small>Laboratorio de Ingeniería Biomédica · UPCH</small><h4 id="professional-job-title-3">Asistente de investigación</h4></div>
+          </header>
+          <p>Colaboré en el desarrollo y la documentación de una plataforma que clasifica comentarios sobre la vacuna contra el VPH.</p>
+          <ul class="professional-job-list"><li><strong>Contribución</strong><span>Desarrollo web y manual de usuario.</span></li><li><strong>Resultado</strong><span>Herramienta de apoyo presentada en una iniciativa universitaria de registro de software.</span></li></ul>
+          <ul class="professional-tags"><li>Inteligencia artificial</li><li>Análisis de datos</li><li>Documentación</li></ul>
+        </div>
+        <figure class="professional-evidence"><img src="assets/images/proyectos/vph/vph-inicio.png" alt="Pantalla inicial de la plataforma de clasificación de comentarios sobre VPH" loading="lazy"><figcaption>Clasificador VPH · Captura de la plataforma</figcaption></figure>
+      </article>
+    </div>
+  </div>
+</div>
+<div class="tab-panel" role="tabpanel" id="panel-formacion" aria-labelledby="tab-formacion" tabindex="0" hidden>
+  <div class="professional-panel-heading"><h3>Formación académica</h3></div>
+  <div class="professional-education">
+    <article class="professional-card">
+      <header class="professional-institution">
+        <img class="professional-upch" src="assets/images/formacion/upch.svg" alt="UPCH" width="100" height="44">
+        <div><small>2021 · Actualidad</small><h4>Ingeniería Informática</h4></div>
+      </header>
+      <p>Universidad Peruana Cayetano Heredia (UPCH)</p>
+      <h4>Áreas de formación</h4>
+      <ul class="professional-tags"><li>Desarrollo de software</li><li>Análisis de datos</li><li>Gestión de proyectos</li><li>Diseño de soluciones tecnológicas</li></ul>
+      <div class="professional-course"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5c4 3 8 3 12 0v-5m4-2v6"/></svg><div><strong>Desarrollo Profesional II · Periodo 2026-2</strong><p>Portafolio del curso y proyección profesional.</p><a href="#plan">Explorar mi plan ↗</a></div></div>
+    </article>
+    <figure class="professional-card professional-campus">
+      <a href="assets/galeria/vida-universitaria-cayetano.jpeg" data-dialog="professionalCampusViewer" aria-label="Ampliar la fotografía del campus de la UPCH">
+        <img src="assets/galeria/vida-universitaria-cayetano.jpeg" alt="Vista de los edificios y áreas verdes del campus de la UPCH" width="960" height="1280" loading="lazy">
+      </a>
+      <figcaption>Universidad Peruana Cayetano Heredia (UPCH)</figcaption>
+    </figure>
+  </div>
+</div>
+<div class="tab-panel" role="tabpanel" id="panel-certificaciones" aria-labelledby="tab-certificaciones" tabindex="0">
+<h3>Certificaciones</h3>
+<div class="certfilters" aria-label="Filtrar certificaciones">
+<button type="button" aria-pressed="true" data-cert-filter>Todas</button>
+<button type="button" aria-pressed="false" data-cert-filter>Competencias profesionales</button>
+<button type="button" aria-pressed="false" data-cert-filter>Ciberseguridad</button>
+<button type="button" aria-pressed="false" data-cert-filter>Metodologías ágiles</button>
+<button type="button" aria-pressed="false" data-cert-filter>Mejora de procesos</button>
+<button type="button" aria-pressed="false" data-cert-filter>Cloud Computing</button>
+<button type="button" aria-pressed="false" data-cert-filter>Data Analytics &amp; Business Intelligence</button>
+</div>
+<div class="certgrid">
+<article class="tile cert realcert" data-cat="Competencias profesionales">
+<button type="button" class="certphoto" data-credential="0" aria-label="Ampliar Remote Work Professional Certification, 19 nov 2026">
+<img src="assets/4cc3df214c130837.jpg" alt="Certificado original: Remote Work Professional Certification" loading="lazy">
+<span>Ampliar ↗</span>
+</button>
+<small>Competencias profesionales</small>
+<h3>Remote Work Professional Certification</h3>
+<p>CertiProf · 19 nov 2026 · Vigente hasta 19 nov 2027</p>
+<div class="certactions">
+<a class="btn" href="assets/certificado-1.pdf" target="_blank" rel="noopener">Abrir PDF ↗</a>
+<a class="btn" href="assets/certificado-1.pdf" download="Remote Work Professional Certification - 2026.pdf">Descargar PDF ↓</a>
+</div>
+</article>
+<article class="tile cert realcert" data-cat="Ciberseguridad">
+<button type="button" class="certphoto" data-credential="1" aria-label="Ampliar Introduction to Cybersecurity">
+<img src="assets/ca3ebce1c14af45b.jpg" alt="Certificado original: Introduction to Cybersecurity" loading="lazy">
+<span>Ampliar ↗</span>
+</button>
+<small>Ciberseguridad</small>
+<h3>Introduction to Cybersecurity</h3>
+<p>Cisco Networking Academy · 7 nov 2025</p>
+<div class="certactions">
+<a class="btn" href="assets/certificado-2.pdf" target="_blank" rel="noopener">Abrir PDF ↗</a>
+<a class="btn" href="assets/certificado-2.pdf" download="Introduction to Cybersecurity.pdf">Descargar PDF ↓</a>
+</div>
+</article>
+<article class="tile cert realcert" data-cat="Metodologías ágiles">
+<button type="button" class="certphoto" data-credential="2" aria-label="Ampliar Scrum Master Professional Certificate">
+<img src="assets/d77c542438461668.jpg" alt="Certificado original: Scrum Master Professional Certificate" loading="lazy">
+<span>Ampliar ↗</span>
+</button>
+<small>Metodologías ágiles</small>
+<h3>Scrum Master Professional Certificate</h3>
+<p>CertiProf · 8 mar 2025 · Vigente hasta 7 mar 2028</p>
+<div class="certactions">
+<a class="btn" href="assets/certificado-3.pdf" target="_blank" rel="noopener">Abrir PDF ↗</a>
+<a class="btn" href="assets/certificado-3.pdf" download="Scrum Master Professional Certificate.pdf">Descargar PDF ↓</a>
+</div>
+</article>
+<article class="tile cert realcert" data-cat="Mejora de procesos">
+<button type="button" class="certphoto" data-credential="3" aria-label="Ampliar Lean Six Sigma White Belt">
+<img src="assets/9b85f421978e0d5c.jpg" alt="Certificado original: Lean Six Sigma White Belt" loading="lazy">
+<span>Ampliar ↗</span>
+</button>
+<small>Mejora de procesos</small>
+<h3>Lean Six Sigma White Belt</h3>
+<p>CertiProf · 7 nov 2023</p>
+<div class="certactions">
+<a class="btn" href="assets/certificado-4.pdf" target="_blank" rel="noopener">Abrir PDF ↗</a>
+<a class="btn" href="assets/certificado-4.pdf" download="Lean Six Sigma White Belt.pdf">Descargar PDF ↓</a>
+</div>
+</article>
+<article class="tile cert realcert" data-cat="Metodologías ágiles">
+<button type="button" class="certphoto" data-credential="4" aria-label="Ampliar Scrum Foundation Professional Certification">
+<img src="assets/1e40eadc410762e1.jpg" alt="Certificado original: Scrum Foundation Professional Certification" loading="lazy">
+<span>Ampliar ↗</span>
+</button>
+<small>Metodologías ágiles</small>
+<h3>Scrum Foundation Professional Certification</h3>
+<p>CertiProf · 6 oct 2023</p>
+<div class="certactions">
+<a class="btn" href="assets/certificado-5.pdf" target="_blank" rel="noopener">Abrir PDF ↗</a>
+<a class="btn" href="assets/certificado-5.pdf" download="Scrum Foundation Professional Certification.pdf">Descargar PDF ↓</a>
+</div>
+</article>
+
+<article class="tile cert realcert" data-cat="Cloud Computing">
+<button type="button" class="certphoto" data-credential="6" aria-label="Ampliar AWS Academy Cloud Foundations">
+<img src="assets/d2a8a1d5d5397ff9.jpg" alt="Certificado original: AWS Academy Cloud Foundations" loading="lazy">
+<span>Ampliar ↗</span>
+</button>
+<small>Cloud Computing</small>
+<h3>AWS Academy Cloud Foundations</h3>
+<p>AWS Academy · Jun 2023 · 20 horas</p>
+<img class="awsbadge" alt="Insignia AWS Academy" src="assets/27531e78d5d37eae.png">
+<a class="certlink" href="https://www.credly.com/go/ya8OZ2NG" target="_blank" rel="noopener">Consultar insignia ↗</a>
+<div class="certactions">
+<a class="btn" href="assets/certificado-7.pdf" target="_blank" rel="noopener">Abrir PDF ↗</a>
+<a class="btn" href="assets/certificado-7.pdf" download="AWS Academy Cloud Foundations.pdf">Descargar PDF ↓</a>
+</div>
+</article>
+<article class="tile cert realcert" data-cat="Data Analytics &amp; Business Intelligence">
+<button class="certphoto" data-credential="7" aria-label="Ampliar Business Intelligence Foundation">
+<img src="assets/business-intelligence.jpg" alt="Certificado original Business Intelligence Foundation" loading="lazy">
+<span>Ampliar ↗</span>
+</button>
+<small>Data Analytics &amp; Business Intelligence</small>
+<h3>Business Intelligence Foundation Professional Certification (BIFPC™)</h3>
+<p>CertiProf · 18 oct 2024</p>
+<small>Vigente hasta 18 oct 2027</small>
+<div class="certactions">
+<a class="btn" href="assets/business-intelligence.pdf" target="_blank" rel="noopener">Abrir PDF ↗</a>
+<a class="btn" href="assets/business-intelligence.pdf" download="Business Intelligence Foundation Professional Certification.pdf">Descargar PDF ↓</a>
+</div>
+</article>
+</div>
+</div>
+<div class="tab-panel" role="tabpanel" id="panel-herramientas" aria-labelledby="tab-herramientas" tabindex="0" hidden>
+  <div class="professional-panel-heading"><h3>Tecnologías y herramientas</h3><p>Herramientas y metodologías aplicadas en mi formación, proyectos y prácticas.</p></div>
+  <div class="professional-tool-grid">
+    <article class="professional-card">
+      <h4>Datos y BI</h4>
+      <ul><li><span class="professional-tool" tabindex="0" data-tech-name="SQL"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6c0-4 16-4 16 0s-16 4-16 0Zm0 0v12c0 4 16 4 16 0V6m-16 6c0 4 16 4 16 0"/></svg><span>SQL</span></span></li><li><span class="professional-tool" tabindex="0" data-tech-name="Python"><img src="assets/images/tecnologias/python.svg" width="28" height="28" alt="" decoding="async"><span>Python</span></span></li><li><span class="professional-tool" tabindex="0" data-tech-name="Power BI"><img src="assets/images/tecnologias/powerbi.svg" width="28" height="28" alt="" decoding="async"><span>Power BI</span></span></li><li><span class="professional-tool" tabindex="0" data-tech-name="Excel"><img src="assets/images/tecnologias/excel.svg" width="28" height="28" alt="" decoding="async"><span>Excel</span></span></li></ul>
+    </article>
+    <article class="professional-card">
+      <h4>Automatización</h4>
+      <ul><li><span class="professional-tool" tabindex="0" data-tech-name="Power Apps"><img src="assets/images/tecnologias/powerapps.svg" width="28" height="28" alt="" decoding="async"><span>Power Apps</span></span></li><li><span class="professional-tool" tabindex="0" data-tech-name="Power Automate"><img src="assets/images/tecnologias/powerautomate.svg" width="28" height="28" alt="" decoding="async"><span>Power Automate</span></span></li><li><span class="professional-tool" tabindex="0" data-tech-name="SharePoint"><img src="assets/images/tecnologias/sharepoint.svg" width="28" height="28" alt="" decoding="async"><span>SharePoint</span></span></li></ul>
+    </article>
+    <article class="professional-card">
+      <h4>Inteligencia Artificial</h4>
+      <ul><li><span class="professional-tool" tabindex="0" data-tech-name="API de OpenAI · GPT-4"><img src="assets/images/tecnologias/openai.svg" width="28" height="28" alt="" decoding="async"><span>API de OpenAI · GPT-4</span></span></li><li><span class="professional-tool" tabindex="0" data-tech-name="Python"><img src="assets/images/tecnologias/python.svg" width="28" height="28" alt="" decoding="async"><span>Python</span></span></li></ul>
+    </article>
+    <article class="professional-card">
+      <h4>Desarrollo</h4>
+      <ul><li><span class="professional-tool" tabindex="0" data-tech-name="HTML"><img src="assets/images/tecnologias/html.svg" width="28" height="28" alt="" decoding="async"><span>HTML</span></span></li><li><span class="professional-tool" tabindex="0" data-tech-name="CSS"><img src="assets/images/tecnologias/css.svg" width="28" height="28" alt="" decoding="async"><span>CSS</span></span></li><li><span class="professional-tool" tabindex="0" data-tech-name="JavaScript"><img src="assets/images/tecnologias/javascript.svg" width="28" height="28" alt="" decoding="async"><span>JavaScript</span></span></li><li><span class="professional-tool" tabindex="0" data-tech-name="PHP"><img src="assets/images/tecnologias/php.svg" width="28" height="28" alt="" decoding="async"><span>PHP</span></span></li><li><span class="professional-tool" tabindex="0" data-tech-name="Kotlin"><img src="assets/images/tecnologias/kotlin.svg" width="28" height="28" alt="" decoding="async"><span>Kotlin</span></span></li><li><span class="professional-tool" tabindex="0" data-tech-name="Angular"><img src="assets/images/tecnologias/angular.svg" width="28" height="28" alt="" decoding="async"><span>Angular</span></span></li><li><span class="professional-tool" tabindex="0" data-tech-name="Git"><img src="assets/images/tecnologias/git.svg" width="28" height="28" alt="" decoding="async"><span>Git</span></span></li></ul>
+    </article>
+    <article class="professional-card">
+      <h4>UX/UI</h4>
+      <ul><li><span class="professional-tool" tabindex="0" data-tech-name="Figma"><img src="assets/images/tecnologias/figma.svg" width="28" height="28" alt="" decoding="async"><span>Figma</span></span></li><li><span class="professional-tool" tabindex="0" data-tech-name="Miro"><img src="assets/images/tecnologias/miro.svg" width="28" height="28" alt="" decoding="async"><span>Miro</span></span></li></ul>
+    </article>
+    <article class="professional-card">
+      <h4>QA</h4>
+      <ul><li><span class="professional-tool" tabindex="0" data-tech-name="Postman"><img src="assets/images/tecnologias/postman.svg" width="28" height="28" alt="" decoding="async"><span>Postman</span></span></li><li><span class="professional-tool" tabindex="0" data-tech-name="JMeter"><img src="assets/images/tecnologias/jmeter.svg" width="28" height="28" alt="" decoding="async"><span>JMeter</span></span></li><li><span class="professional-tool" tabindex="0" data-tech-name="Jenkins"><img src="assets/images/tecnologias/jenkins.svg" width="28" height="28" alt="" decoding="async"><span>Jenkins</span></span></li></ul>
+    </article>
+    <article class="professional-card">
+      <h4>Gestión de proyectos</h4>
+      <ul><li><span class="professional-tool" tabindex="0" data-tech-name="Jira"><img src="assets/images/tecnologias/jira.svg" width="28" height="28" alt="" decoding="async"><span>Jira</span></span></li><li><span class="professional-tool" tabindex="0" data-tech-name="Trello"><img src="assets/images/tecnologias/trello.svg" width="28" height="28" alt="" decoding="async"><span>Trello</span></span></li><li><span class="professional-tool" tabindex="0" data-tech-name="Scrum"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 1 4 7m-4-7 1-4m-1 4 4-1"/></svg><span>Scrum</span></span></li><li><span class="professional-tool" tabindex="0" data-tech-name="Kanban"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v16H3zm6 0v16m6-16v16M5 8h2m4 0h2m4 0h2"/></svg><span>Kanban</span></span></li></ul>
+    </article>
+  </div>
+  <p class="professional-tool-note">Intereses de especialización: Data Engineering, Data Science e Inteligencia Artificial.</p>
+</div>
+</section>
+<section class="view" data-view id="proyectos" aria-labelledby="proyectos-title">
+<div class="view-intro"><span class="view-kicker">Galería</span><h2 id="proyectos-title">Proyectos
+</h2></div>
+<p>Explora mis proyectos por área y abre cada tarjeta para conocer mi contribución.</p>
+<div class="filters">
+<button aria-pressed="true" data-filter="Todos">Todos</button>
+<button aria-pressed="false" data-filter="Datos">Datos</button>
+<button aria-pressed="false" data-filter="IA">IA</button>
+<button aria-pressed="false" data-filter="Investigación">Investigación</button>
+<button aria-pressed="false" data-filter="UX/UI">UX/UI</button>
+<button aria-pressed="false" data-filter="Desarrollo">Desarrollo</button>
+</div>
+<div class="projectgrid">
+<article class="tile tilt project" data-cat="Datos">
+<div class="art real-art accidentes-cover"><img src="assets/images/proyectos/accidentes-peru/accidentes-peru-dashboard-01.jpeg" alt="Mapa del Perú con accidentes de tránsito e indicadores del dashboard" loading="lazy"></div>
+<small>Datos · Business Intelligence · 2021–2023</small>
+<h3>Dashboard de accidentes de tránsito fatales en el Perú</h3>
+<p>Desarrollo de un dashboard interactivo en Power BI orientado al análisis de accidentes de tránsito en las carreteras del Perú, permitiendo identificar patrones geográficos, temporales y factores asociados a la siniestralidad vial.</p>
+<ul class="project-tools" aria-label="Tecnologías"><li>Microsoft Power BI</li></ul>
+<button type="button" class="details" data-dialog="accidentesDialog">Ver proyecto ↗</button>
+</article>
+<article class="tile tilt project" data-cat="IA" data-extra-category="Investigación|Datos">
+<div class="art real-art vph-cover"><img src="assets/images/proyectos/vph/vph-inicio.png" alt="Pantalla inicial" width="1117" height="775" loading="lazy"></div>
+<small>IA · Investigación · Datos · 2023–2024</small>
+<h3>Plataforma de clasificación automática de comentarios sobre la vacuna contra el VPH</h3>
+<p>Participé en el desarrollo y la documentación de una plataforma web que clasifica comentarios sobre la vacuna contra el Virus del Papiloma Humano (VPH) mediante inteligencia artificial.</p>
+<ul class="project-tools" aria-label="Tecnologías y herramientas"><li>API de OpenAI</li><li>GPT-4</li><li>Procesamiento de Lenguaje Natural (NLP)</li></ul>
+<button type="button" class="details" data-dialog="vphDialog">Ver proyecto ↗</button>
+</article>
+<article class="tile tilt project" data-cat="UX/UI">
+<div class="art real-art kanban-cover"><img src="assets/images/proyectos/kanban/kanban-tablero.jpeg" alt="Tablero Kanban" width="1303" height="839" loading="lazy"></div>
+<small>UX/UI · Proyecto académico grupal · 2025</small>
+<h3>Tablero web de gestión de proyectos Kanban</h3>
+<p>Diseño de una plataforma colaborativa para organizar proyectos, asignar responsabilidades y visualizar el progreso de las tareas con Kanban.</p>
+<ul class="project-tools" aria-label="Herramientas y metodologías"><li>Figma</li><li>Scrum</li><li>Kanban</li><li>Diseño UX/UI</li></ul>
+<button type="button" class="details" data-dialog="kanbanDialog">Ver proyecto ↗</button>
+</article>
+<article class="tile tilt project" data-cat="UX/UI" data-extra-category="Desarrollo">
+<div class="art real-art documentTracker-cover"><img src="assets/images/proyectos/document-tracker/document-tracker-inicio.png" alt="Página principal" width="1435" height="677" loading="lazy"></div>
+<small>UX/UI · Desarrollo · 2025</small>
+<h3>Document Tracker – Sistema web de gestión y seguimiento documental</h3>
+<p>Diseño, prototipado y desarrollo de una aplicación web demostrativa para digitalizar la gestión documental y el seguimiento de trámites administrativos y académicos de FACI y FAVEZ.</p>
+<p class="documentTracker-status">Aplicación web demostrativa</p>
+<ul class="project-tools" aria-label="Tecnologías"><li>HTML</li><li>PHP</li><li>JavaScript</li><li>Figma</li></ul>
+<button type="button" class="details" data-dialog="documentTrackerDialog">Ver proyecto ↗</button>
+</article>
+<article class="tile tilt project" data-cat="Desarrollo" data-extra-category="UX/UI">
+<div class="art real-art planchef-cover"><img src="assets/images/proyectos/planchef/planchef-app-menu.jpeg" alt="Planificación diaria y semanal" width="1600" height="885" loading="lazy"></div>
+<small>Desarrollo · UX/UI · Proyecto académico</small>
+<h3>Planchef Perú – Aplicación móvil de recetas y planificación de menús</h3>
+<p>Desarrollé una aplicación Android para planificar menús diarios y semanales con recetas peruanas, consultar información nutricional y gestionar datos en tiempo real.</p>
+<p class="planchef-status"><span aria-hidden="true">✓</span> Aplicación funcional</p>
+<ul class="project-tools" aria-label="Tecnologías y herramientas"><li>Android Studio</li><li>Android</li><li>Figma</li><li>Diseño UX/UI</li><li>Prototipado interactivo</li><li>Gestión de datos en tiempo real</li></ul>
+<button type="button" class="details" data-dialog="planchefDialog">Ver proyecto ↗</button>
+</article>
+<article class="tile tilt project" data-cat="Desarrollo">
+<div class="art real-art rutalab-cover"><img src="assets/images/proyectos/rutalab/rutalab-dijkstra.jpeg" alt="Mapa de Dijkstra con la ruta calculada entre dos puntos de Miraflores" width="1424" height="852" loading="lazy"></div>
+<small>Desarrollo · Proyecto académico grupal · 2026</small>
+<h3>RutaLab – Visualización interactiva de algoritmos de rutas</h3>
+<p>Plataforma web interactiva que permite visualizar y comprender algoritmos de búsqueda y optimización de rutas mediante laberintos, mapas geográficos reales y simulaciones de redes informáticas.</p>
+<ul class="project-tools" aria-label="Tecnologías"><li>Python</li><li>Flask</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>OSMnx</li><li>OpenStreetMap</li><li>Estructuras de datos basadas en grafos</li></ul>
+<button type="button" class="details" data-dialog="rutalabDialog">Ver proyecto ↗</button>
+</article>
+</div>
+<p class="note">Las maquetas conceptuales están identificadas en la galería. Las evidencias disponibles se reúnen en el detalle de cada proyecto.</p>
+</section>
+<section class="view" data-view id="competencias" aria-labelledby="competencias-title">
+<div class="view-intro"><span class="view-kicker">Práctica profesional</span><h2 id="competencias-title">Competencias <em>blandas</em>
+</h2></div>
+<div class="skills-layout"><div class="skill-list">
+<details>
+<summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20v-2a4 4 0 0 1 4-4h3a4 4 0 0 1 4 4v2m2-6a4 4 0 0 1 5 4v2M12 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm4-3a3 3 0 0 1 0 6"/></svg><span>Trabajo en equipo</span></summary>
+<p>Colaborar con distintos perfiles para construir soluciones útiles.</p>
+</details>
+<details>
+<summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11h-9l-5 4v-4H4zM8 9h8m-8 3h5"/></svg><span>Comunicación</span></summary>
+<p>Escuchar necesidades y traducirlas en requerimientos claros.</p>
+</details>
+<details>
+<summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg><span>Gestión del tiempo</span></summary>
+<p>Organizar entregas académicas y responsabilidades profesionales.</p>
+</details>
+<details>
+<summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h14l-3-3m5 13H6l3 3M18 7l-3 3M6 17l3-3"/></svg><span>Adaptabilidad</span></summary>
+<p>Aprender herramientas y ajustar soluciones ante nuevos requerimientos.</p>
+</details>
+<details>
+<summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17h6m-5 4h4m-5-6c0-2-3-3-3-6a6 6 0 1 1 12 0c0 3-3 4-3 6"/></svg><span>Resolución de problemas</span></summary>
+<p>Analizar causas y validar alternativas antes de implementar.</p>
+</details>
+<details>
+<summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M7 16v-4m5 4V8m5 8V5"/></svg><span>Pensamiento analítico</span></summary>
+<p>Ordenar información y comparar alternativas antes de decidir.</p>
+</details>
+<details>
+<summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4L12 3Z"/></svg><span>Creatividad</span></summary>
+<p>Explorar maneras de representar y resolver una necesidad.</p>
+</details>
+<details>
+<summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-3-2-6-2-9-1v13c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v13"/></svg><span>Aprendizaje continuo</span></summary>
+<p>Incorporar herramientas y ajustar el enfoque con la práctica.</p>
+</details>
+</div><div class="skills-notes">
+<article class="tile reflection">
+<h3>Reflexión y aplicación práctica</h3>
+<p>Durante mis prácticas en la Unidad de Simulación he aprendido que una solución tecnológica requiere comprender a sus usuarios. Al ajustar los sistemas institucionales según sus necesidades, he fortalecido la comunicación, el trabajo colaborativo y la capacidad de adaptarme a cambios. Esta experiencia me ayuda a conectar la calidad técnica con la utilidad real de una aplicación.</p>
+</article>
+<article class="case">
+<small>CASO PRÁCTICO / KANBAN 2025</small>
+<h3>Del requerimiento a una solución colaborativa.</h3>
+<div class="caseflow">
+<div>01 · Escuchar<br/>
+<strong>Requerimientos</strong>
+</div>
+<div>02 · Diseñar<br/>
+<strong>Flujos y prototipos</strong>
+</div>
+<div>03 · Validar<br/>
+<strong>Pruebas y documentación</strong>
+</div>
+</div>
+<p>En el proyecto grupal Kanban participé como analista funcional y diseñadora UX/UI, colaborando con el equipo en la definición de interacciones y las pruebas de calidad. Esta experiencia me permitió fortalecer la comunicación y el trabajo en equipo.</p>
+</article>
+</div></div></section>
+<section class="view" data-view id="anexos" aria-labelledby="anexos-title">
+<div class="view-intro"><span class="view-kicker">Exposición digital</span><h2 id="anexos-title">Logros y <em>reconocimientos</em>
+</h2></div>
+<div class="award-gallery">
+<article class="tile award award-medal"><div class="award-art"><div class="award-object"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 3 3 6m7-6-3 6m3 6a5 5 0 1 1-10 0 5 5 0 0 1 10 0ZM12 13v4m-2-2h4"/></svg></div></div><div class="award-content isef-info"><small>Regeneron ISEF · 2021</small><h3>Segundo premio internacional – USAID</h3><p class="award-subtitle" lang="en">USAID Science for Development</p><p><span lang="en">Climate and Environmental Protection</span> · Mayo de 2021</p><p>Recibí el segundo premio especial de USAID al representar al Perú con una investigación sobre ecotableros sostenibles elaborados a partir de pulpa de café.</p><ul class="award-tags"><li class="pill">Investigación científica</li><li class="pill">Innovación</li><li class="pill">Sostenibilidad</li></ul><p class="award-status"><svg class="award-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Reconocimiento verificable en fuente oficial</p><div class="award-actions"><a class="btn primary" href="https://www.societyforscience.org/press-release/2021-regeneron-isef-sao-awards/" target="_blank" rel="noopener noreferrer"><svg class="award-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6m0-6-9 9"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Ver reconocimiento oficial</a>
+<a class="btn " href="https://www.youtube.com/watch?v=2KDvEdehEMs" target="_blank" rel="noopener noreferrer"><svg class="award-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14Z"/></svg>Ver ceremonia de premiación</a><button type="button" data-dialog="isefDetails">Ver detalles</button><button type="button" data-dialog="isefGallery" id="openIsefGallery" hidden>Ver evidencias</button></div></div></article>
+<article class="tile award award-volunteer"><div class="award-art"><div class="award-object"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 20-7-7a4 4 0 0 1 7-4 4 4 0 0 1 7 4z"/></svg></div></div><div class="award-content volunteer-info"><div><small>Constancia emitida el 24 de agosto de 2026</small><h3>Voluntariado internacional – REIEEPUID</h3><p class="award-subtitle">Estudiante voluntaria de Perú</p><p>Participé en una iniciativa internacional de la REIEEPUID que fortaleció mi compromiso con la colaboración y la responsabilidad social.</p><ul class="award-tags"><li class="pill">Voluntariado internacional</li><li class="pill">Colaboración</li><li class="pill">Responsabilidad social</li></ul><p class="award-status"><svg class="award-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8m-8 4h8"/></svg>Participación acreditada</p><div class="award-actions"><a class="btn primary" href="assets/documentos/constancia-voluntariado-reieepuid-2026.pdf" data-dialog="volunteerDocument">Ver constancia</a><a class="btn" href="assets/documentos/constancia-voluntariado-reieepuid-2026.pdf" download>Descargar constancia ↓</a></div></div><a class="volunteer-preview" href="assets/documentos/constancia-voluntariado-reieepuid-2026.pdf" data-dialog="volunteerDocument" aria-label="Ampliar vista previa de la constancia"><img src="assets/documentos/constancia-voluntariado-reieepuid-2026.png" alt="Vista previa de la constancia original de REIEEPUID" loading="lazy"></a></div></article>
+<article class="tile award award-software">
+  <div class="award-art"><div class="award-object">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c5-2 8-5 8-10V6l-8-4-8 4v6c0 5 3 8 8 10Z"/><path d="m9 9-2 2 2 2m6-4 2 2-2 2m-2-5-2 6"/></svg>
+  </div></div>
+  <div class="award-content">
+    <small>INDECOPI · 2024</small>
+    <h3>Software registrado ante INDECOPI</h3>
+    <p class="award-subtitle">Plataforma de clasificación automática de comentarios sobre la vacuna contra el VPH</p>
+    <p>Integrante del equipo desarrollador en la Universidad Peruana Cayetano Heredia.</p>
+    <ul class="award-tags"><li class="pill">Inteligencia artificial</li><li class="pill">Análisis de datos</li><li class="pill">Innovación tecnológica</li><li class="pill">Propiedad intelectual</li></ul>
+    <p class="award-status">Derecho de autor por software · Registro 1359 según CTI Vitae</p>
+    <div class="award-actions">
+      <a class="btn primary" href="https://ciencias.cayetano.edu.pe/noticias/%F0%9F%9A%80-despega-ingenieria-en-la-upch-15-softwares-registrados-ante-indecopi-en-el-2024-por-38-estudiantes-de-biomedica-4-de-ambiental-y-3-de-informatica/" target="_blank" rel="noopener noreferrer">Ver publicación oficial ↗</a>
+      <a class="btn" href="https://ctivitae.concytec.gob.pe/appDirectorioCTI/VerDatosInvestigador.do?id_investigador=160463" target="_blank" rel="noopener noreferrer">Consultar registro ↗</a>
+      <button type="button" id="openSoftwareEvidence">Ver evidencias</button>
+    </div>
+  </div>
+</article>
+</div>
+<section class="annex-moments" aria-labelledby="annex-moments-title">
+  <h3 id="annex-moments-title">Más allá del código</h3>
+  <p>Momentos y experiencias que forman parte de mi crecimiento personal, académico y profesional</p>
+  <div class="annex-gallery-filters" id="annexGalleryFilters" role="group" aria-label="Filtrar galería" hidden></div>
+  <p class="annex-gallery-status" id="annexGalleryStatus" role="status"></p>
+  <div class="annex-photo-grid" id="annexPhotoGrid"></div>
+</section>
+</section>
+
+<section class="view contact-view" id="contacto" data-view aria-labelledby="contacto-title">
+  <div class="view-intro contact-intro">
+    <h2 id="contacto-title">Trabajemos <em>juntos</em></h2>
+    <p>Si tienes un proyecto, una oportunidad profesional o una pregunta, escríbeme.</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-links">
+      <article class="contact-panel contact-email">
+        <div class="contact-channel">
+          <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3z m0 2 9 6 9-6"/></svg></span>
+          <div><strong>Correo personal</strong><a id="contact-personal" href="mailto:limaalexandranancy@gmail.com">limaalexandranancy@gmail.com</a></div>
+          <button type="button" class="icon-button" data-copy-address="contact-personal" aria-label="Copiar correo personal" title="Copiar correo personal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h12v12H8zM16 8V4H4v12h4"/></svg></button>
+        </div>
+      </article>
+      <article class="contact-panel contact-email">
+        <div class="contact-channel">
+          <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5c4 3 8 3 12 0v-5m4-2v6"/></svg></span>
+          <div><strong>Correo institucional</strong><a id="contact-institucional" href="mailto:alexandra.lima@upch.pe">alexandra.lima@upch.pe</a></div>
+          <button type="button" class="icon-button" data-copy-address="contact-institucional" aria-label="Copiar correo institucional" title="Copiar correo institucional"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h12v12H8zM16 8V4H4v12h4"/></svg></button>
+        </div>
+      </article>
+      <a class="contact-panel contact-channel contact-social" href="https://www.linkedin.com/in/alexandra-lima-45574a28b" target="_blank" rel="noopener">
+        <span class="contact-icon"><img src="assets/images/tecnologias/linkedin.svg" alt="" width="18" height="18"></span>
+        <span><strong>LinkedIn</strong><small>Alexandra Lima</small></span><span class="contact-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="contact-panel contact-channel contact-social" href="https://github.com/alexandralima1602" target="_blank" rel="noopener">
+        <span class="contact-icon"><img src="assets/images/tecnologias/github.svg" alt="" width="18" height="18"></span>
+        <span><strong>GitHub</strong><small>alexandralima1602</small></span><span class="contact-arrow" aria-hidden="true">↗</span>
+      </a>
+      <p class="contact-status" id="copyStatus" role="status"></p>
+      <p class="contact-location">Lima, Perú</p>
+    </div>
+    <form class="contact-panel contact-form" id="contactForm" method="post">
+      <h3>Envíame un mensaje</h3>
+      <p class="contact-help" id="contactHelp">Prepara un borrador para abrirlo en tu aplicación de correo.</p>
+      <fieldset class="contact-inputs" id="contactInputs" aria-label="Datos del mensaje">
+        <label>Destinatario
+          <select name="recipient" required>
+            <option value="personal" selected>Correo personal</option>
+            <option value="institucional">Correo institucional</option>
+          </select>
+        </label>
+        <div class="contact-fields">
+          <label>Nombre <input name="name" type="text" autocomplete="name" required maxlength="100" placeholder="Tu nombre"></label>
+          <label>Correo <input name="email" type="email" autocomplete="email" required maxlength="180" placeholder="tu@ejemplo.com"></label>
+        </div>
+        <label>Asunto <input name="subject" type="text" required maxlength="140" placeholder="Proyecto, prácticas o consulta"></label>
+        <label>Mensaje <textarea name="message" rows="5" maxlength="1200" required placeholder="Cuéntame sobre tu proyecto u oportunidad"></textarea></label>
+      </fieldset>
+      <div class="contact-form-actions">
+        <button class="btn contact-submit" id="contactSubmit" type="submit" aria-describedby="contactHelp">Preparar borrador</button>
+        <a class="btn" id="contactDraft" hidden>Abrir en mi correo ↗</a>
+      </div>
+      <p class="contact-status" id="contactFormStatus" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+<footer class="end">
+<a href="#contacto">Contacto ↗</a>
+</footer>
+<dialog id="annexPhotoViewer" aria-labelledby="annexPhotoTitle">
+  <header>
+    <div><h2 id="annexPhotoTitle"></h2><p id="annexPhotoMeta"></p></div>
+    <button type="button" data-close autofocus>Cerrar ✕</button>
+  </header>
+  <figure>
+    <img id="annexPhotoImage" alt="">
+    <figcaption id="annexPhotoCaption"></figcaption>
+  </figure>
+  <div class="annex-photo-navigation">
+    <button type="button" id="annexPhotoPrevious" aria-label="Imagen anterior">← <span>Anterior</span></button>
+    <span id="annexPhotoPosition" role="status"></span>
+    <button type="button" id="annexPhotoNext" aria-label="Imagen siguiente"><span>Siguiente</span> →</button>
+  </div>
+</dialog>
+<dialog id="vphDialog" aria-labelledby="vphTitle">
+<header><h2 id="vphTitle">Plataforma de clasificación automática de comentarios sobre la vacuna contra el VPH</h2><button type="button" data-close autofocus>Cerrar ✕</button></header>
+<p><small>2023–2024 · Universidad Peruana Cayetano Heredia</small></p>
+<p><strong>Procesamiento de Lenguaje Natural aplicado a la salud pública.</strong> Participé en el desarrollo y la documentación de una plataforma web que clasifica comentarios sobre la vacuna contra el Virus del Papiloma Humano (VPH) mediante inteligencia artificial. La plataforma utiliza la API de OpenAI y GPT-4 para identificar posturas y dudas, y exporta los resultados para su análisis en investigaciones de salud pública.</p>
+<h3>Objetivo de la investigación</h3><p>Facilitar el análisis automatizado de comentarios sobre la vacunación contra el VPH para identificar opiniones, dudas y preocupaciones del público.</p>
+<h3>Tecnologías y herramientas</h3><ul class="project-tools" aria-label="Tecnologías y herramientas"><li>API de OpenAI</li><li>GPT-4</li><li>Procesamiento de Lenguaje Natural (NLP)</li><li>IA generativa</li><li>Procesamiento de CSV y XLSX</li><li>Aplicación web</li></ul>
+<h3>Funcionalidades</h3><ul><li>Integración con la API de OpenAI y carga de archivos Excel (XLSX) y CSV.</li><li>Vista previa de los datos y selección de la columna de comentarios.</li><li>Clasificación automática mediante IA y generación de una columna con los resultados.</li><li>Exportación de los resultados en formato CSV.</li></ul>
+<h3>Flujo de procesamiento</h3><ol class="vph-flow"><li>Carga de archivos</li><li>Selección de comentarios</li><li>Clasificación mediante IA</li><li>Visualización de resultados</li><li>Exportación CSV</li></ol>
+<h3>Categorías de clasificación</h3><ol start="0"><li>Postura contraria a la vacuna contra el VPH.</li><li>Postura a favor de la vacuna contra el VPH.</li><li>Dudas sobre la vacuna contra el VPH.</li><li>Comentarios no relacionados con la vacuna contra el VPH.</li></ol>
+<h3>Resultados reportados por el proyecto</h3><p>La plataforma reporta una precisión de <strong>91,7 %</strong> para comentarios contrarios a la vacuna y de <strong>90 %</strong> para comentarios que expresan dudas. Estas cifras corresponden a esas dos categorías.</p>
+<h3>Mi contribución individual</h3><p>Colaboré en el desarrollo y la documentación de la plataforma, incluida la elaboración del manual de usuario y la descripción de los procedimientos de carga, clasificación automática y exportación.</p>
+<h3>Capturas de la plataforma</h3><p>Las copias del portafolio ocultan el texto original de los comentarios y los campos sensibles.</p>
+<div class="vph-controls"><button type="button" data-vph-step="-1">← Anterior</button><span id="vphPosition" role="status">1 / 4</span><button type="button" data-vph-step="1">Siguiente →</button><button type="button" id="vphZoom" aria-pressed="false">Ampliar captura</button></div>
+<figure class="vph-slide"><div class="vph-image"><img src="assets/images/proyectos/vph/vph-inicio.png" alt="Pantalla inicial" width="1117" height="775" loading="lazy"></div><figcaption><h4>Pantalla inicial</h4><p>Presentación de la plataforma, las categorías de clasificación y los resultados reportados.</p></figcaption></figure>
+<figure class="vph-slide" hidden><div class="vph-image"><img src="assets/images/proyectos/vph/vph-carga-archivo.png" alt="Carga de archivos" width="1398" height="688" loading="lazy"></div><figcaption><h4>Carga de archivos</h4><p>Selección de un archivo CSV o XLSX para procesarlo en la plataforma.</p></figcaption></figure>
+<figure class="vph-slide" hidden><div class="vph-image"><img src="assets/images/proyectos/vph/vph-datos.png" alt="Vista de datos y selección de columna" width="726" height="695" loading="lazy"></div><figcaption><h4>Vista de datos y selección de columna</h4><p>Vista de la tabla cargada y del campo para indicar qué columna contiene los comentarios.</p></figcaption></figure>
+<figure class="vph-slide" hidden><div class="vph-image"><img src="assets/images/proyectos/vph/vph-resultados.png" alt="Resultados y exportación CSV" width="825" height="599" loading="lazy"></div><figcaption><h4>Resultados y exportación CSV</h4><p>Tabla con la columna generada por GPT-4 y la opción para descargar los resultados.</p></figcaption></figure>
+</dialog>
+<dialog id="documentTrackerDialog" aria-labelledby="documentTrackerTitle">
+<header><h2 id="documentTrackerTitle">Document Tracker – Sistema web de gestión y seguimiento documental</h2><button type="button" data-close autofocus>Cerrar ✕</button></header>
+<p><small>2025 · Universidad Peruana Cayetano Heredia · FACI y FAVEZ</small></p>
+<p>Diseño, prototipado y desarrollo de una aplicación web demostrativa para digitalizar la gestión documental y el seguimiento de trámites administrativos y académicos de FACI y FAVEZ. La demo reúne la información, el estado y el recorrido de cada trámite entre áreas administrativas en una interfaz centralizada.</p>
+<h3>Objetivo</h3><p>Facilitar la organización, consulta y trazabilidad de los trámites documentales para mejorar el seguimiento de los procesos administrativos.</p>
+<h3>Funcionalidades de la aplicación demostrativa</h3><ul><li>Dashboard de trámites registrados, pendientes y finalizados.</li><li>Registro, gestión, búsqueda y filtrado de trámites por tipo y estado.</li><li>Consulta de datos del remitente y de las áreas de origen y destino.</li><li>Seguimiento por número de trámite y DNI, con visualización cronológica de estados y derivaciones.</li><li>Consulta del historial de movimientos y de los archivos PDF anexados.</li><li>Gestión de usuarios, empleados y áreas.</li></ul>
+<h3>Mi participación</h3><p>Participé en el diseño, prototipado y desarrollo de la aplicación. Mi aporte se centró en el diseño de interfaces, la digitalización de procesos y el desarrollo de funcionalidades para el seguimiento administrativo.</p>
+<h3>Capturas de Document Tracker</h3><p>Los datos personales e identificadores de los trámites se ocultaron en las imágenes del portafolio.</p>
+<div class="documentTracker-controls"><button type="button" data-documenttracker-step="-1">← Anterior</button><span id="documentTrackerPosition" role="status">1 / 4</span><button type="button" data-documenttracker-step="1">Siguiente →</button><button type="button" id="documentTrackerZoom" aria-pressed="false">Ampliar captura</button></div>
+<figure class="documentTracker-slide"><div class="documentTracker-image"><img src="assets/images/proyectos/document-tracker/document-tracker-inicio.png" alt="Página principal" width="1435" height="677" loading="lazy"></div><figcaption><h4>Página principal</h4><p>Dashboard con indicadores de trámites registrados, pendientes y finalizados.</p></figcaption></figure>
+<figure class="documentTracker-slide" hidden><div class="documentTracker-image"><img src="assets/images/proyectos/document-tracker/document-tracker-gestion.png" alt="Gestión documental" width="1439" height="773" loading="lazy"></div><figcaption><h4>Gestión documental</h4><p>Vista de un trámite con sus campos de clasificación y las áreas de origen y destino.</p></figcaption></figure>
+<figure class="documentTracker-slide" hidden><div class="documentTracker-image"><img src="assets/images/proyectos/document-tracker/document-tracker-historial.png" alt="Seguimiento" width="1473" height="708" loading="lazy"></div><figcaption><h4>Seguimiento</h4><p>Vista cronológica de las derivaciones y los estados del trámite entre áreas administrativas.</p></figcaption></figure>
+<figure class="documentTracker-slide" hidden><div class="documentTracker-image"><img src="assets/images/proyectos/document-tracker/document-tracker-seguimiento.png" alt="Historial documental" width="1423" height="624" loading="lazy"></div><figcaption><h4>Historial documental</h4><p>Tabla de movimientos entre áreas que muestra la opción de consultar los archivos PDF anexados.</p></figcaption></figure>
+</dialog>
+<dialog id="kanbanDialog" aria-labelledby="kanbanTitle">
+<header><h2 id="kanbanTitle">Tablero web de gestión de proyectos Kanban</h2><button type="button" data-close autofocus>Cerrar ✕</button></header>
+<p><small>Proyecto académico grupal · 2025 · Universidad Peruana Cayetano Heredia</small></p>
+<p>Proyecto orientado al diseño de una plataforma web colaborativa para gestionar, organizar y dar seguimiento a proyectos con Kanban. El diseño facilita la distribución de responsabilidades, la visualización del progreso y la comunicación del equipo.</p>
+<h3>Herramientas y metodologías</h3><ul class="project-tools" aria-label="Herramientas y metodologías"><li>Figma</li><li>Scrum</li><li>Kanban</li><li>Diseño UX/UI</li><li>Análisis funcional</li><li>Wireframes</li><li>Prototipado interactivo</li><li>Pruebas de calidad (QA)</li></ul>
+<h3>Funcionalidades contempladas en el diseño</h3><ul><li>Registro y configuración del perfil de usuario.</li><li>Creación de espacios de trabajo y organización de múltiples proyectos.</li><li>Gestión visual de tareas en los estados Backlog, Por hacer, En progreso y Hecho.</li><li>Asignación de responsables, niveles de prioridad y fechas límite.</li><li>Checklist de actividades, comentarios colaborativos y archivos adjuntos.</li><li>Navegación entre el tablero, el dashboard y la configuración.</li></ul>
+<h3>Mi contribución individual</h3>
+<p><strong>Analista funcional y diseñadora UX/UI.</strong> Participé en el análisis funcional de los requerimientos, el diseño de wireframes y prototipos en Figma, la definición de interfaces y flujos de navegación y el apoyo a las pruebas de calidad. Mi aporte se enfocó en mejorar la experiencia de usuario y facilitar la organización visual de las actividades del equipo.</p>
+<h3>Trabajo del equipo de desarrollo</h3><p>La implementación del sistema formó parte del trabajo del equipo de desarrollo del proyecto grupal.</p>
+<h3>Evidencias del proceso de diseño y desarrollo</h3>
+<div class="kanban-controls"><button type="button" data-kanban-step="-1">← Anterior</button><span id="kanbanPosition" role="status">1 / 4</span><button type="button" data-kanban-step="1">Siguiente →</button><button type="button" id="kanbanZoom" aria-pressed="false">Ampliar captura</button></div>
+<figure class="kanban-slide"><div class="kanban-image"><img src="assets/images/proyectos/kanban/kanban-tablero.jpeg" alt="Tablero Kanban" width="1303" height="839" loading="lazy"></div><figcaption><h4>Tablero Kanban</h4><p>Diseño del tablero para organizar tareas por estado, ver sus prioridades y seguir el avance del proyecto.</p></figcaption></figure>
+<figure class="kanban-slide" hidden><div class="kanban-image"><img src="assets/images/proyectos/kanban/kanban-detalle-tarea.jpeg" alt="Detalle de tareas" width="1600" height="878" loading="lazy"></div><figcaption><h4>Detalle de tareas</h4><p>Vista de una tarea con prioridad, responsable, fecha límite, checklist, comentarios y archivos adjuntos.</p></figcaption></figure>
+<figure class="kanban-slide" hidden><div class="kanban-image"><img src="assets/images/proyectos/kanban/kanban-espacios.jpeg" alt="Espacios de trabajo" width="1329" height="801" loading="lazy"></div><figcaption><h4>Espacios de trabajo</h4><p>Diseño de un espacio de trabajo que organiza varios proyectos y muestra los equipos asociados.</p></figcaption></figure>
+<figure class="kanban-slide" hidden><div class="kanban-image"><img src="assets/images/proyectos/kanban/kanban-registro.jpeg" alt="Registro de usuario" width="1151" height="703" loading="lazy"></div><figcaption><h4>Registro de usuario</h4><p>Pantalla de bienvenida para completar la configuración inicial del perfil.</p></figcaption></figure>
+</dialog>
+<dialog id="planchefDialog" aria-labelledby="planchefTitle">
+<header><h2 id="planchefTitle">Planchef Perú – Aplicación móvil de recetas y planificación de menús</h2><button type="button" data-close autofocus>Cerrar ✕</button></header>
+<p><small>Proyecto académico · Desarrollo de aplicaciones móviles</small></p>
+<p>Desarrollé una aplicación Android para planificar menús diarios y semanales con recetas peruanas, consultar información nutricional y gestionar datos en tiempo real. El proyecto abarcó desde el prototipado en Figma hasta la implementación en Android Studio, la instalación y las pruebas funcionales en un dispositivo móvil.</p>
+<h3>Tecnologías y herramientas</h3><ul class="project-tools" aria-label="Tecnologías y herramientas"><li>Android Studio</li><li>Android</li><li>Figma</li><li>Diseño UX/UI</li><li>Prototipado interactivo</li><li>Gestión de datos en tiempo real</li></ul>
+<h3>Funcionalidades de la aplicación</h3><ul><li>Planificación de menús diarios y semanales y generación de planes personalizados.</li><li>Visualización de recetas peruanas y selección de alternativas.</li><li>Consulta de calorías, proteínas, carbohidratos y grasas.</li><li>Guardado de planes alimenticios y navegación entre pantallas.</li></ul>
+<h3>Proceso de desarrollo</h3><ol><li>Diseño de interfaces y experiencia de usuario.</li><li>Creación de prototipos interactivos en Figma.</li><li>Definición de flujos de navegación.</li><li>Desarrollo de la aplicación en Android Studio.</li><li>Instalación y pruebas funcionales en un dispositivo móvil.</li></ol>
+<h3>Evidencias del proyecto</h3><p>La captura del menú documenta la aplicación desarrollada. Las otras tres imágenes corresponden al diseño y prototipado en Figma.</p>
+<div class="planchef-controls"><button type="button" data-planchef-step="-1">← Anterior</button><span id="planchefPosition" role="status">1 / 4</span><button type="button" data-planchef-step="1">Siguiente →</button><button type="button" id="planchefZoom" aria-pressed="false">Ampliar captura</button></div>
+<figure class="planchef-slide"><div class="planchef-image"><img src="assets/images/proyectos/planchef/planchef-app-menu.jpeg" alt="Planificación diaria y semanal" width="1600" height="885" loading="lazy"></div><figcaption><small>Aplicación desarrollada</small><h4>Planificación diaria y semanal</h4><p>Pantallas de la aplicación instalada. Muestran la selección de un plan, el menú diario y semanal, la información nutricional y los controles para elegir alternativas y guardar el plan.</p></figcaption></figure>
+<figure class="planchef-slide" hidden><div class="planchef-image"><img src="assets/images/proyectos/planchef/planchef-prototipo-figma.jpeg" alt="Flujo de navegación en Figma" width="1106" height="830" loading="lazy"></div><figcaption><small>Diseño y prototipado UX/UI</small><h4>Flujo de navegación en Figma</h4><p>Prototipo interactivo que muestra cómo se conectan las pantallas de acceso, inicio, menús, planes y recetas.</p></figcaption></figure>
+<figure class="planchef-slide" hidden><div class="planchef-image"><img src="assets/images/proyectos/planchef/planchef-login.jpeg" alt="Diseño de inicio de sesión" width="478" height="769" loading="lazy"></div><figcaption><small>Diseño y prototipado UX/UI</small><h4>Diseño de inicio de sesión</h4><p>Diseño de la pantalla de bienvenida y acceso. La captura documenta la interfaz del prototipo.</p></figcaption></figure>
+<figure class="planchef-slide" hidden><div class="planchef-image"><img src="assets/images/proyectos/planchef/planchef-inicio.jpeg" alt="Diseño de pantalla principal" width="528" height="774" loading="lazy"></div><figcaption><small>Diseño y prototipado UX/UI</small><h4>Diseño de pantalla principal</h4><p>Propuesta de página de inicio con el plan del día, recomendaciones y notificaciones representadas en el diseño.</p></figcaption></figure>
+</dialog>
+<dialog id="accidentesDialog" aria-labelledby="accidentesTitle">
+<header><h2 id="accidentesTitle">Dashboard de accidentes de tránsito fatales en el Perú</h2><button type="button" data-close autofocus>Cerrar ✕</button></header>
+<p><small>Business Intelligence y análisis de datos · 2021–2023</small></p>
+<p>Desarrollo de un dashboard interactivo en Power BI orientado al análisis de accidentes de tránsito en las carreteras del Perú, permitiendo identificar patrones geográficos, temporales y factores asociados a la siniestralidad vial.</p>
+<h3>Objetivo del análisis</h3><p>Identificar dónde y cuándo se registran los accidentes de tránsito fatales, y explorar los factores asociados en las carreteras del Perú durante 2021–2023.</p>
+<h3>Funcionalidades principales</h3><ul><li>Mapa de accidentes de tránsito e indicadores de fallecidos, lesionados y vehículos dañados.</li><li>Análisis por tipo de accidente y características de la vía.</li><li>Comparación de fallecimientos por mes y año, y ranking por departamento.</li><li>Análisis de condiciones climáticas y causas principales.</li><li>Distribución de accidentes fatales por hora.</li><li>Filtros interactivos por año, mes, día, departamento, provincia y distrito.</li><li>Información contextual mediante <i lang="en">tooltips</i> personalizados.</li></ul>
+<h3>Tecnologías utilizadas</h3><ul class="project-tools"><li>Microsoft Power BI</li></ul>
+<h3>Capturas del dashboard</h3>
+<div class="accidentes-controls"><button type="button" data-accidentes-step="-1">← Anterior</button><span id="accidentesPosition" role="status">1 / 2</span><button type="button" data-accidentes-step="1">Siguiente →</button><button type="button" id="accidentesZoom" aria-pressed="false">Ampliar captura</button></div>
+<figure class="accidentes-slide"><div class="accidentes-image"><img src="assets/images/proyectos/accidentes-peru/accidentes-peru-dashboard-01.jpeg" alt="Mapa del Perú con accidentes de tránsito e indicadores del dashboard" loading="lazy"></div><figcaption><h4>Mapa e indicadores de siniestralidad</h4><p>Ubicación de accidentes, indicadores generales, características de la vía y comparación mensual y anual.</p></figcaption></figure>
+<figure class="accidentes-slide" hidden><div class="accidentes-image"><img src="assets/images/proyectos/accidentes-peru/accidentes-peru-dashboard-02.jpeg" alt="Panel con ranking departamental, gráfico por hora y tooltip personalizado" loading="lazy"></div><figcaption><h4>Distribución, causas y condiciones</h4><p>Ranking por departamento, condiciones climáticas, causas y distribución horaria, con un ejemplo de información contextual.</p></figcaption></figure>
+</dialog>
+<dialog id="rutalabDialog" aria-labelledby="rutalabTitle">
+<header><h2 id="rutalabTitle">RutaLab – Visualización interactiva de algoritmos de rutas</h2><button type="button" data-close autofocus>Cerrar ✕</button></header>
+<p><small>Proyecto académico grupal · 2026 · Algoritmos y estructuras de datos</small></p>
+<p>Plataforma web interactiva que permite visualizar y comprender algoritmos de búsqueda y optimización de rutas mediante laberintos, mapas geográficos reales y simulaciones de redes informáticas.</p>
+<h3>Tecnologías</h3><ul class="project-tools" aria-label="Tecnologías"><li>Python</li><li>Flask</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>OSMnx</li><li>OpenStreetMap</li><li>Estructuras de datos basadas en grafos</li></ul>
+<h3>Mi contribución individual</h3>
+<p>Implementé y visualicé el algoritmo Bellman-Ford aplicado al enrutamiento de redes informáticas, con análisis de pesos negativos y representación del recorrido paso a paso.</p>
+<h3>Módulos desarrollados en equipo</h3>
+<div class="rutalab-gallery">
+<div class="rutalab-controls"><button type="button" data-rutalab-step="-1">← Anterior</button><span id="rutalabPosition" role="status">1 / 3</span><button type="button" data-rutalab-step="1">Siguiente →</button><button type="button" id="rutalabZoom" aria-pressed="false">Ampliar captura</button></div>
+<figure class="rutalab-slide"><div class="rutalab-image"><img src="assets/images/proyectos/rutalab/rutalab-dijkstra.jpeg" alt="Mapa de Dijkstra con la ruta calculada entre dos puntos de Miraflores" width="1424" height="852" loading="lazy"></div><figcaption><h4>Rutas geográficas – Dijkstra y Johnson</h4><p>Cálculo de rutas óptimas sobre mapas reales, con selección de origen y destino, optimización por distancia o tiempo y visualización de resultados.</p></figcaption></figure>
+<figure class="rutalab-slide" hidden><div class="rutalab-image"><img src="assets/images/proyectos/rutalab/rutalab-redes.jpeg" alt="Topología de red con el recorrido de Bellman-Ford y sus costos de enlace" width="1417" height="830" loading="lazy"></div><figcaption><h4>Redes informáticas – Bellman-Ford</h4><p>Simulación de enrutamiento entre routers, switches y computadoras que muestra los costos de enlace, los pesos negativos, la relajación de aristas y el camino óptimo.</p></figcaption></figure>
+<figure class="rutalab-slide" hidden><div class="rutalab-image"><img src="assets/images/proyectos/rutalab/rutalab-laberinto.jpeg" alt="Laberinto con el recorrido BFS, el robot y las métricas de exploración" width="1417" height="845" loading="lazy"></div><figcaption><h4>Laberinto – BFS y DFS</h4><p>Visualización de la búsqueda en anchura y profundidad mediante un laberinto con un robot animado, recorrido paso a paso y métricas de exploración.</p></figcaption></figure>
+</div>
+<!-- Añadir la URL real del repositorio al atributo href y quitar hidden cuando esté disponible. -->
+<a class="btn" target="_blank" rel="noopener noreferrer" hidden>Ver código en GitHub ↗</a>
+</dialog>
+<dialog id="projectDialog" aria-labelledby="projectTitle">
+<header>
+<h2 id="projectTitle">
+</h2>
+<button data-close autofocus>Cerrar ✕</button>
+</header>
+<div id="dialogContent">
+</div>
+</dialog>
+<dialog id="careerDocument" aria-labelledby="careerDocumentTitle">
+  <header>
+    <h2 id="careerDocumentTitle">Mi plan de carrera original</h2>
+    <div class="career-document-actions">
+      <a class="btn" href="assets/documentos/plan-de-carrera.pdf" target="_blank" rel="noopener">Abrir PDF ↗</a>
+      <a class="btn" href="assets/documentos/plan-de-carrera.pdf" download="Plan-de-carrera.pdf">Descargar PDF ↓</a>
+      <button type="button" data-close autofocus>Cerrar ✕</button>
+    </div>
+  </header>
+  <div id="careerDocumentBody"></div>
+  <template id="careerDocumentPreview">
+    <object class="cv-pdf" data="assets/documentos/plan-de-carrera.pdf" type="application/pdf" aria-label="Plan de carrera original, nueve páginas">
+      <p>Usa «Abrir PDF» o «Descargar PDF» para consultar el documento en este navegador.</p>
+    </object>
+  </template>
+</dialog>
+<dialog id="professionalCampusViewer" aria-labelledby="professionalCampusTitle">
+  <header>
+    <h2 id="professionalCampusTitle">Universidad Peruana Cayetano Heredia (UPCH)</h2>
+    <button type="button" data-close autofocus>Cerrar ✕</button>
+  </header>
+  <img src="assets/galeria/vida-universitaria-cayetano.jpeg" alt="Vista panorámica del campus de la UPCH" width="960" height="1280" loading="lazy">
+</dialog>
+<dialog id="cvViewer" aria-labelledby="cvTitle">
+<header>
+<h2 id="cvTitle">Currículum Vitae</h2>
+<div class="actions">
+<a class="btn" href="assets/documentos/cv-alexandra-lima.pdf" target="_blank" rel="noopener">Abrir PDF ↗</a>
+<a class="btn" href="assets/documentos/cv-alexandra-lima.pdf" download="CV_Alexandra_Lima.pdf">Descargar PDF ↓</a>
+<button data-close autofocus>Cerrar ✕</button>
+</div>
+</header>
+<object class="cv-pdf" data="assets/documentos/cv-alexandra-lima.pdf" type="application/pdf" aria-label="Currículum Vitae de Alexandra Lima, tres páginas"><p>Para ver el documento en este navegador, usa «Abrir PDF» o «Descargar PDF».</p></object>
+</dialog>
+<dialog id="credentialDialog" aria-labelledby="credentialTitle">
+<header>
+<div>
+<h2 id="credentialTitle">
+</h2>
+<p id="credentialDate">
+</p>
+</div>
+<div class="actions">
+<a class="btn" id="credentialOpen" target="_blank" rel="noopener">Abrir PDF ↗</a>
+<a class="btn" id="credentialDownload" download>Descargar PDF ↓</a>
+<button data-close autofocus>Cerrar ✕</button>
+</div>
+</header>
+<img id="credentialImage" alt="">
+</dialog>
+<dialog id="isefDetails" class="award-dialog" aria-labelledby="isefDetailsTitle"><header><h2 id="isefDetailsTitle">Segundo premio internacional – USAID</h2><button type="button" data-close autofocus>Cerrar ✕</button></header><p>Obtuve el segundo premio especial internacional otorgado por USAID en Regeneron ISEF 2021, representando al Perú con una investigación orientada al aprovechamiento de residuos de pulpa de café para la elaboración de ecotableros sostenibles.</p><dl class="award-facts"><div><dt>Proyecto</dt><dd><cite lang="en">Coffee Pulp Ecoboards in the High Yurinaki Annex – 2020</cite>.</dd></div><div><dt>Código de proyecto</dt><dd>ENEV071</dd></div><div><dt>Representación</dt><dd>Junín, Perú</dd></div><div><dt>Premio otorgado</dt><dd>USD 3,000</dd></div><div><dt>Institución que otorgó el premio</dt><dd>Agencia de los Estados Unidos para el Desarrollo Internacional (USAID)</dd></div><div><dt>Programa</dt><dd>USAID Science for Development</dd></div><div><dt>Categoría</dt><dd>Climate and Environmental Protection</dd></div><div><dt>Fecha</dt><dd>Mayo de 2021</dd></div></dl><p>Regeneron ISEF 2021 reunió a más de 1,800 finalistas de 64 países, regiones y territorios. <a href="https://www.societyforscience.org/press-release/2021-regeneron-international-science-and-engineering-fair/" target="_blank" rel="noopener noreferrer">Consultar cifras de la edición</a>.</p><div class="award-actions"><a class="btn primary" href="https://www.societyforscience.org/press-release/2021-regeneron-isef-sao-awards/" target="_blank" rel="noopener noreferrer"><svg class="award-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6m0-6-9 9"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Ver reconocimiento oficial</a>
+<a class="btn " href="https://www.youtube.com/watch?v=2KDvEdehEMs" target="_blank" rel="noopener noreferrer"><svg class="award-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14Z"/></svg>Ver ceremonia de premiación</a></div></dialog>
+<dialog id="isefGallery" class="award-dialog" aria-labelledby="isefGalleryTitle"><header><h2 id="isefGalleryTitle">Evidencias de participación y premiación</h2><button type="button" data-close autofocus>Cerrar ✕</button></header><div id="isefThumbnails" class="ise-gallery-grid"><figure class="ise-gallery-item" hidden><button type="button" class="ise-gallery-preview" aria-label="Ampliar captura de la ceremonia"><img src="assets/images/reconocimientos/isef-ceremonia-premiacion-2021.jpeg" alt="Diapositiva de USAID que muestra a Alexandra Lima Quispe en el segundo puesto de Climate and Environmental Protection" width="1334" height="836"></button><figcaption><strong>Entrega de los premios especiales de USAID</strong><p>Captura de la ceremonia de Regeneron ISEF 2021 donde se anuncia el segundo puesto de Alexandra Lima Quispe en la categoría Climate and Environmental Protection.</p><p>Fuente oficial: <a href="https://www.youtube.com/watch?v=2KDvEdehEMs" target="_blank" rel="noopener noreferrer">Ceremonia de premiación de Society for Science</a>. <a href="https://www.societyforscience.org/press-release/2021-regeneron-isef-sao-awards/" target="_blank" rel="noopener noreferrer">Consultar publicación de resultados</a>.</p></figcaption></figure><figure class="ise-gallery-item" hidden><button type="button" class="ise-gallery-preview" aria-label="Ampliar publicación de resultados"><img src="assets/images/reconocimientos/isef-publicacion-oficial-2021.jpg" alt="Publicación de Society for Science que registra el segundo premio para el proyecto ENEV071 de Alexandra Nancy Lima Quispe" width="1440" height="900"></button><figcaption><strong>Publicación oficial de resultados</strong><p>Captura del anuncio que identifica el segundo premio de USAID en Climate and Environmental Protection para el proyecto ENEV071.</p><p>Fuente oficial: <a href="https://www.societyforscience.org/press-release/2021-regeneron-isef-sao-awards/" target="_blank" rel="noopener noreferrer">Resultados de los premios especiales en Society for Science</a>.</p></figcaption></figure></div><div id="isefExpanded" hidden><button type="button" id="isefBack">← Volver a la galería</button><figure><img id="isefLarge" alt=""><figcaption id="isefCaption"></figcaption></figure><div class="ise-gallery-navigation"><button type="button" id="isefPrevious" aria-label="Evidencia anterior">←</button><span id="isefPosition" role="status"></span><button type="button" id="isefNext" aria-label="Evidencia siguiente">→</button></div></div></dialog>
+<dialog id="volunteerDocument" class="award-dialog" aria-labelledby="volunteerDocumentTitle"><header><h2 id="volunteerDocumentTitle">Constancia de voluntariado · REIEEPUID</h2><button type="button" data-close autofocus>Cerrar ✕</button></header><div class="award-actions"><a class="btn " href="assets/documentos/constancia-voluntariado-reieepuid-2026.pdf" target="_blank" rel="noopener noreferrer"><svg class="award-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6m0-6-9 9"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Abrir PDF original</a><a class="btn" href="assets/documentos/constancia-voluntariado-reieepuid-2026.pdf" download>Descargar constancia ↓</a></div><object class="volunteer-pdf" data="assets/documentos/constancia-voluntariado-reieepuid-2026.pdf" type="application/pdf" aria-label="PDF original de la constancia de voluntariado"><img src="assets/documentos/constancia-voluntariado-reieepuid-2026.png" alt="Primera página de la constancia original de voluntariado"></object></dialog>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "photos": [
+    {
+      "id": "reconocimiento-proyecto-vph",
+      "file": "reconocimiento-proyecto-vph.jpeg",
+      "title": "Reconocimiento al proyecto VPH",
+      "description": "Fotografía grupal del reconocimiento al proyecto de clasificación de comentarios sobre el VPH.",
+      "category": "investigacion",
+      "date": "",
+      "featured": true
+    },
+    {
+      "id": "centro-simulacion-famed",
+      "file": "centro-simulacion-famed.png",
+      "title": "Centro de Simulación FAMED",
+      "description": "Centro de Simulación de la Facultad de Medicina de la UPCH, en el cuarto piso, donde realizo mis prácticas.",
+      "category": "profesional",
+      "date": "",
+      "featured": false
+    },
+    {
+      "id": "induccion-practicas",
+      "file": "induccion-practicas.jpeg",
+      "title": "Inducción de prácticas preprofesionales",
+      "description": "Charla de bienvenida al iniciar mis prácticas preprofesionales.",
+      "category": "profesional",
+      "date": "",
+      "featured": false
+    },
+    {
+      "id": "vida-universitaria-cayetano",
+      "file": "vida-universitaria-cayetano.jpeg",
+      "title": "Mi vida universitaria en Cayetano",
+      "description": "Vista panorámica de la Universidad Peruana Cayetano Heredia, donde desarrollo mi formación profesional.",
+      "category": "universitaria",
+      "date": "",
+      "featured": false
+    }
+  ]
+}
